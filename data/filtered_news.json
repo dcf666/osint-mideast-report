@@ -8,14 +8,14 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "伊拉克",
       "伊朗",
+      "伊拉克",
       "油價"
     ],
     "action_hits": [
+      "封鎖",
       "油價",
-      "制裁",
-      "封鎖"
+      "制裁"
     ]
   },
   {
@@ -27,8 +27,8 @@
     "lang": "zh",
     "relevance_score": 64,
     "entity_hits": [
-      "哈马斯",
-      "以军"
+      "以军",
+      "哈马斯"
     ],
     "action_hits": [
       "空袭"
@@ -43,13 +43,13 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
+      "houthi",
       "saudi",
-      "riyadh",
-      "houthi"
+      "riyadh"
     ],
     "action_hits": [
-      "strike",
-      "attack"
+      "attack",
+      "strike"
     ]
   },
   {
@@ -65,8 +65,8 @@
       "israel"
     ],
     "action_hits": [
-      "strike",
       "attack",
+      "strike",
       "killed"
     ]
   },
