@@ -1,11 +1,10 @@
 {
   "markets": {
     "brent": {
-      "current": 90.83999633789062,
-      "day_change_pct": -3.98,
-      "war_change_pct": 0.39,
+      "current": 91.95999908447266,
+      "day_change_pct": -3.65,
+      "war_change_pct": 1.62,
       "dates": [
-        "10/16",
         "10/19",
         "10/20",
         "10/21",
@@ -34,10 +33,10 @@
         "11/23",
         "11/24",
         "11/25",
-        "11/27"
+        "11/27",
+        "11/30"
       ],
       "prices": [
-        109.86,
         109.55,
         108.79,
         108.82,
@@ -66,16 +65,16 @@
         89.37,
         91.4,
         94.61,
-        90.84
+        95.44,
+        91.96
       ],
-      "updated": "2026-11-29T08:31:29.496408"
+      "updated": "2026-11-30T09:41:17.713714"
     },
     "wti": {
-      "current": 83.08000183105469,
-      "day_change_pct": -0.72,
-      "war_change_pct": -3.13,
+      "current": 84.08999633789062,
+      "day_change_pct": 1.22,
+      "war_change_pct": -1.95,
       "dates": [
-        "10/16",
         "10/19",
         "10/20",
         "10/21",
@@ -104,10 +103,10 @@
         "11/23",
         "11/24",
         "11/25",
-        "11/27"
+        "11/27",
+        "11/30"
       ],
       "prices": [
-        101.41,
         103.66,
         101.79,
         97.15,
@@ -136,16 +135,16 @@
         80.17,
         82.05,
         83.68,
-        83.08
+        83.08,
+        84.09
       ],
-      "updated": "2026-11-29T08:31:29.625389"
+      "updated": "2026-11-30T09:41:17.788895"
     },
     "gold": {
-      "current": 3668.5,
-      "day_change_pct": 3.75,
-      "war_change_pct": -18.14,
+      "current": 3683.0,
+      "day_change_pct": 1.19,
+      "war_change_pct": -17.82,
       "dates": [
-        "10/16",
         "10/19",
         "10/20",
         "10/21",
@@ -174,10 +173,10 @@
         "11/23",
         "11/24",
         "11/25",
-        "11/27"
+        "11/27",
+        "11/30"
       ],
       "prices": [
-        4181.1,
         4160.1,
         4142.6,
         4150.0,
@@ -206,14 +205,15 @@
         3651.4,
         3561.9,
         3535.8,
-        3668.5
+        3639.6,
+        3683.0
       ],
-      "updated": "2026-11-29T08:31:29.723252"
+      "updated": "2026-11-30T09:41:17.863812"
     },
     "usd_cny": {
-      "current": 6.654099941253662,
-      "day_change_pct": -0.15,
-      "war_change_pct": -1.02,
+      "current": 6.640600204467773,
+      "day_change_pct": -0.35,
+      "war_change_pct": -1.27,
       "dates": [
         "10/20",
         "10/21",
@@ -244,7 +244,7 @@
         "11/25",
         "11/26",
         "11/27",
-        "11/29"
+        "11/30"
       ],
       "prices": [
         6.69,
@@ -276,16 +276,15 @@
         6.66,
         6.66,
         6.66,
-        6.65
+        6.64
       ],
-      "updated": "2026-11-29T08:31:29.824419"
+      "updated": "2026-11-30T09:41:17.943731"
     },
     "nat_gas": {
-      "current": 3.490999937057495,
-      "day_change_pct": 6.79,
-      "war_change_pct": 18.94,
+      "current": 3.4560000896453857,
+      "day_change_pct": -1.0,
+      "war_change_pct": 17.75,
       "dates": [
-        "10/16",
         "10/19",
         "10/20",
         "10/21",
@@ -314,10 +313,10 @@
         "11/23",
         "11/24",
         "11/25",
-        "11/27"
+        "11/27",
+        "11/30"
       ],
       "prices": [
-        3.12,
         3.06,
         2.96,
         2.79,
@@ -346,188 +345,137 @@
         3.18,
         3.32,
         3.27,
-        3.49
+        3.49,
+        3.46
       ],
-      "updated": "2026-11-29T08:31:29.923160"
+      "updated": "2026-11-30T09:41:18.021299"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": 15.74,
-      "change_pct": 2.08,
-      "high": 15.88,
-      "low": 14.9,
-      "volume": 1033491
+      "price": 15.89,
+      "change_pct": 0.95,
+      "high": 15.97,
+      "low": 15.43,
+      "volume": 994601
     },
     "600026": {
       "name": "中远海能",
-      "price": 16.82,
-      "change_pct": 2.13,
-      "high": 16.94,
-      "low": 16.0,
-      "volume": 460550
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601975": {
       "name": "招商南油",
-      "price": 3.6,
-      "change_pct": 0.84,
-      "high": 3.62,
-      "low": 3.47,
-      "volume": 1623855
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600938": {
       "name": "中国海油",
-      "price": 30.97,
-      "change_pct": 0.32,
-      "high": 31.25,
-      "low": 30.53,
-      "volume": 402694
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "601857": {
       "name": "中国石油",
-      "price": 12.51,
-      "change_pct": -1.96,
-      "high": 12.76,
-      "low": 12.31,
-      "volume": 1465556
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600028": {
       "name": "中国石化",
-      "price": 5.74,
-      "change_pct": -3.37,
-      "high": 5.95,
-      "low": 5.66,
-      "volume": 3366236
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "603619": {
       "name": "中曼石油",
-      "price": 16.94,
-      "change_pct": 4.31,
-      "high": 16.99,
-      "low": 16.08,
-      "volume": 210105
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "600759": {
       "name": "洲际油气",
-      "price": 1.68,
-      "change_pct": 1.2,
-      "high": 1.69,
-      "low": 1.61,
-      "volume": 1183315
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601808": {
       "name": "中海油服",
-      "price": 12.25,
-      "change_pct": 1.32,
-      "high": 12.32,
-      "low": 11.95,
-      "volume": 141647
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "002353": {
       "name": "杰瑞股份",
-      "price": 71.38,
-      "change_pct": 10.0,
-      "high": 71.38,
-      "low": 64.56,
-      "volume": 201793
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600803": {
       "name": "新奥股份",
-      "price": 21.74,
-      "change_pct": -0.5,
-      "high": 22.28,
-      "low": 21.52,
-      "volume": 125981
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600256": {
       "name": "广汇能源",
-      "price": 6.5,
-      "change_pct": 2.36,
-      "high": 6.57,
-      "low": 6.25,
-      "volume": 1127449
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601919": {
       "name": "中远海控",
-      "price": 17.48,
-      "change_pct": -1.13,
-      "high": 17.72,
-      "low": 17.15,
-      "volume": 962017
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600760": {
       "name": "中航沈飞",
-      "price": 44.7,
-      "change_pct": 5.92,
-      "high": 44.87,
-      "low": 41.9,
-      "volume": 194889
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "600893": {
       "name": "航发动力",
-      "price": 33.53,
-      "change_pct": 7.99,
-      "high": 33.65,
-      "low": 31.05,
-      "volume": 315909
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "600150": {
       "name": "中国船舶",
-      "price": 35.29,
-      "change_pct": 1.99,
-      "high": 35.47,
-      "low": 33.88,
-      "volume": 973079
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600547": {
       "name": "山东黄金",
-      "price": 24.37,
-      "change_pct": 4.59,
-      "high": 24.37,
-      "low": 22.84,
-      "volume": 826004
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600988": {
       "name": "赤峰黄金",
-      "price": 37.6,
-      "change_pct": 6.52,
-      "high": 37.77,
-      "low": 34.43,
-      "volume": 579917
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "600489": {
       "name": "中金黄金",
-      "price": 17.87,
-      "change_pct": 4.5,
-      "high": 17.88,
-      "low": 16.79,
-      "volume": 828608
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601088": {
       "name": "中国神华",
-      "price": 50.86,
-      "change_pct": -4.04,
-      "high": 52.7,
-      "low": 50.01,
-      "volume": 556057
+      "price": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     }
   },
   "sectors": {
     "航运": {
-      "change_pct": -1.07
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "石油": {
-      "change_pct": null
+      "change_pct": null,
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "天然气": {
-      "change_pct": 7.45
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "军工": {
-      "change_pct": 2.61
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "黄金": {
-      "change_pct": 6.15
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     }
   },
   "news": [
@@ -546,8 +494,8 @@
       ],
       "action_hits": [
         "封鎖",
-        "油價",
-        "制裁"
+        "制裁",
+        "油價"
       ]
     },
     {
@@ -576,8 +524,8 @@
       "relevance_score": 80,
       "entity_hits": [
         "houthi",
-        "saudi",
-        "riyadh"
+        "riyadh",
+        "saudi"
       ],
       "action_hits": [
         "attack",
@@ -593,13 +541,30 @@
       "lang": "en",
       "relevance_score": 77,
       "entity_hits": [
-        "hamas",
-        "israel"
+        "israel",
+        "hamas"
       ],
       "action_hits": [
         "attack",
-        "strike",
-        "killed"
+        "killed",
+        "strike"
+      ]
+    },
+    {
+      "source": "BBC中东",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 21:25:49 GMT",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "lang": "en",
+      "relevance_score": 70,
+      "entity_hits": [
+        "houthi",
+        "yemen",
+        "saudi"
+      ],
+      "action_hits": [
+        "attack"
       ]
     },
     {
@@ -611,12 +576,12 @@
       "lang": "en",
       "relevance_score": 67,
       "entity_hits": [
-        "hamas",
-        "israel"
+        "israel",
+        "hamas"
       ],
       "action_hits": [
-        "strike",
-        "killed"
+        "killed",
+        "strike"
       ]
     },
     {
@@ -628,12 +593,12 @@
       "lang": "en",
       "relevance_score": 67,
       "entity_hits": [
-        "hamas",
-        "israel"
+        "israel",
+        "hamas"
       ],
       "action_hits": [
-        "strike",
-        "killed"
+        "killed",
+        "strike"
       ]
     },
     {
@@ -649,8 +614,8 @@
         "kuwait"
       ],
       "action_hits": [
-        "strike",
-        "killed"
+        "killed",
+        "strike"
       ]
     }
   ],
@@ -698,6 +663,20 @@
       "lang": "en"
     },
     {
+      "event_id": "fa8d35fc7ea2",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "location": "也门",
+      "first_seen_time": "2026-11-29T21:25:49+00:00",
+      "last_updated_time": "2026-11-29T21:25:49+00:00",
+      "current_status": "active_conflict",
+      "trend": "stable",
+      "confidence": 70,
+      "source_count": 1,
+      "source": "BBC中东",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "lang": "en"
+    },
+    {
       "event_id": "16415adb186c",
       "title": "以军再度空袭加沙医院",
       "location": "中东地区",
@@ -715,7 +694,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "10/31",
         "11/1",
         "11/2",
         "11/3",
@@ -744,7 +722,8 @@
         "11/26",
         "11/27",
         "11/28",
-        "11/29"
+        "11/29",
+        "11/30"
       ],
       "transits": [
         0,
@@ -836,34 +815,27 @@
         21,
         69
       ],
-      "date_label": "11月29日"
+      "date_label": "11月30日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-11-29",
+      "hormuz_last_date": "2026-11-30",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 48,
+      "vlcc_stale_days": 49,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-11-29"
+      "routes_date": "2026-11-30"
     }
   },
   "meta": {
-    "report_date": "2026.11.29",
-    "report_date_cn": "2026年11月29日",
-    "war_day": 275,
+    "report_date": "2026.11.30",
+    "report_date_cn": "2026年11月30日",
+    "war_day": 276,
     "war_start": "2026-02-28",
-    "generated_at": "2026-11-29T16:32:30.504665+08:00",
-    "generated_at_cn": "2026-11-29 16:32:30 北京时间"
+    "generated_at": "2026-11-30T17:42:58.209100+08:00",
+    "generated_at_cn": "2026-11-30 17:42:58 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-01",
-      "brent": 88.75,
-      "wti": 86.45999908447266,
-      "gold": 4487.89990234375,
-      "usd_cny": 6.719600200653076
-    },
     {
       "date": "2026-09-02",
       "brent": 95.30000305175781,
@@ -1486,6 +1458,13 @@
       "wti": 83.08000183105469,
       "gold": 3668.5,
       "usd_cny": 6.654099941253662
+    },
+    {
+      "date": "2026-11-30",
+      "brent": 91.95999908447266,
+      "wti": 84.08999633789062,
+      "gold": 3683.0,
+      "usd_cny": 6.640600204467773
     }
   ]
 }

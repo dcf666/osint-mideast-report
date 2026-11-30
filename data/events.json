@@ -42,6 +42,20 @@
     "lang": "en"
   },
   {
+    "event_id": "fa8d35fc7ea2",
+    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "location": "也门",
+    "first_seen_time": "2026-11-29T21:25:49+00:00",
+    "last_updated_time": "2026-11-29T21:25:49+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 70,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
+  },
+  {
     "event_id": "16415adb186c",
     "title": "以军再度空袭加沙医院",
     "location": "中东地区",

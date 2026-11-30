@@ -14,8 +14,8 @@
     ],
     "action_hits": [
       "封鎖",
-      "油價",
-      "制裁"
+      "制裁",
+      "油價"
     ]
   },
   {
@@ -44,8 +44,8 @@
     "relevance_score": 80,
     "entity_hits": [
       "houthi",
-      "saudi",
-      "riyadh"
+      "riyadh",
+      "saudi"
     ],
     "action_hits": [
       "attack",
@@ -61,13 +61,30 @@
     "lang": "en",
     "relevance_score": 77,
     "entity_hits": [
-      "hamas",
-      "israel"
+      "israel",
+      "hamas"
     ],
     "action_hits": [
       "attack",
-      "strike",
-      "killed"
+      "killed",
+      "strike"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 29 Nov 2026 21:25:49 GMT",
+    "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+    "lang": "en",
+    "relevance_score": 70,
+    "entity_hits": [
+      "houthi",
+      "yemen",
+      "saudi"
+    ],
+    "action_hits": [
+      "attack"
     ]
   },
   {
@@ -79,12 +96,12 @@
     "lang": "en",
     "relevance_score": 67,
     "entity_hits": [
-      "hamas",
-      "israel"
+      "israel",
+      "hamas"
     ],
     "action_hits": [
-      "strike",
-      "killed"
+      "killed",
+      "strike"
     ]
   },
   {
@@ -96,12 +113,12 @@
     "lang": "en",
     "relevance_score": 67,
     "entity_hits": [
-      "hamas",
-      "israel"
+      "israel",
+      "hamas"
     ],
     "action_hits": [
-      "strike",
-      "killed"
+      "killed",
+      "strike"
     ]
   },
   {
@@ -117,8 +134,8 @@
       "kuwait"
     ],
     "action_hits": [
-      "strike",
-      "killed"
+      "killed",
+      "strike"
     ]
   }
 ]
