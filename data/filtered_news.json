@@ -8,14 +8,14 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "油價",
       "伊拉克",
+      "油價",
       "伊朗"
     ],
     "action_hits": [
+      "封鎖",
       "油價",
-      "制裁",
-      "封鎖"
+      "制裁"
     ]
   },
   {
@@ -27,8 +27,8 @@
     "lang": "zh",
     "relevance_score": 64,
     "entity_hits": [
-      "哈马斯",
-      "以军"
+      "以军",
+      "哈马斯"
     ],
     "action_hits": [
       "空袭"
@@ -43,8 +43,8 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "riyadh",
       "houthi",
+      "riyadh",
       "saudi"
     ],
     "action_hits": [
@@ -61,13 +61,13 @@
     "lang": "en",
     "relevance_score": 77,
     "entity_hits": [
-      "israel",
-      "hamas"
+      "hamas",
+      "israel"
     ],
     "action_hits": [
       "strike",
-      "killed",
-      "attack"
+      "attack",
+      "killed"
     ]
   },
   {
@@ -80,11 +80,28 @@
     "relevance_score": 70,
     "entity_hits": [
       "houthi",
-      "yemen",
-      "saudi"
+      "saudi",
+      "yemen"
     ],
     "action_hits": [
       "attack"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 02 Dec 2026 13:50:57 GMT",
+    "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+    "lang": "en",
+    "relevance_score": 63,
+    "entity_hits": [
+      "arabian sea",
+      "iran"
+    ],
+    "action_hits": [
+      "shipping",
+      "tanker"
     ]
   },
   {
