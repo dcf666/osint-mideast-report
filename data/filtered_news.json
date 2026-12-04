@@ -9,13 +9,13 @@
     "relevance_score": 88,
     "entity_hits": [
       "伊拉克",
-      "油價",
-      "伊朗"
+      "伊朗",
+      "油價"
     ],
     "action_hits": [
+      "制裁",
       "封鎖",
-      "油價",
-      "制裁"
+      "油價"
     ]
   },
   {
@@ -27,11 +27,31 @@
     "lang": "zh",
     "relevance_score": 64,
     "entity_hits": [
-      "以军",
-      "哈马斯"
+      "哈马斯",
+      "以军"
     ],
     "action_hits": [
       "空袭"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 03 Dec 2026 19:10:57 GMT",
+    "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+    "lang": "en",
+    "relevance_score": 90,
+    "entity_hits": [
+      "yemen",
+      "syria",
+      "saudi",
+      "houthi"
+    ],
+    "action_hits": [
+      "attack",
+      "killed",
+      "strike"
     ]
   },
   {
@@ -44,12 +64,12 @@
     "relevance_score": 80,
     "entity_hits": [
       "houthi",
-      "riyadh",
-      "saudi"
+      "saudi",
+      "riyadh"
     ],
     "action_hits": [
-      "strike",
-      "attack"
+      "attack",
+      "strike"
     ]
   },
   {
@@ -65,9 +85,9 @@
       "israel"
     ],
     "action_hits": [
-      "strike",
       "attack",
-      "killed"
+      "killed",
+      "strike"
     ]
   },
   {
@@ -79,9 +99,9 @@
     "lang": "en",
     "relevance_score": 70,
     "entity_hits": [
-      "houthi",
+      "yemen",
       "saudi",
-      "yemen"
+      "houthi"
     ],
     "action_hits": [
       "attack"
@@ -117,8 +137,8 @@
       "iran"
     ],
     "action_hits": [
-      "strike",
-      "killed"
+      "killed",
+      "strike"
     ]
   }
 ]
