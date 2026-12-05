@@ -1,11 +1,10 @@
 {
   "markets": {
     "brent": {
-      "current": 90.23999786376953,
-      "day_change_pct": -5.34,
-      "war_change_pct": -5.53,
+      "current": 91.62999725341797,
+      "day_change_pct": -1.41,
+      "war_change_pct": -6.42,
       "dates": [
-        "10/22",
         "10/23",
         "10/26",
         "10/27",
@@ -34,10 +33,10 @@
         "11/30",
         "12/01",
         "12/02",
-        "12/03"
+        "12/03",
+        "12/04"
       ],
       "prices": [
-        113.17,
         116.72,
         115.81,
         113.88,
@@ -66,16 +65,16 @@
         95.66,
         94.79,
         95.33,
-        90.24
+        92.94,
+        91.63
       ],
-      "updated": "2026-12-04T01:54:07.225344"
+      "updated": "2026-12-05T08:54:27.104207"
     },
     "wti": {
-      "current": 84.30999755859375,
-      "day_change_pct": -3.08,
-      "war_change_pct": -7.66,
+      "current": 83.1500015258789,
+      "day_change_pct": -1.43,
+      "war_change_pct": -10.62,
       "dates": [
-        "10/22",
         "10/23",
         "10/26",
         "10/27",
@@ -104,10 +103,10 @@
         "11/30",
         "12/01",
         "12/02",
-        "12/03"
+        "12/03",
+        "12/04"
       ],
       "prices": [
-        99.47,
         103.27,
         101.76,
         99.9,
@@ -136,16 +135,16 @@
         82.4,
         86.41,
         86.99,
-        84.31
+        84.36,
+        83.15
       ],
-      "updated": "2026-12-04T01:54:07.377903"
+      "updated": "2026-12-05T08:54:27.222785"
     },
     "gold": {
-      "current": 3757.89990234375,
-      "day_change_pct": 2.13,
-      "war_change_pct": -17.23,
+      "current": 3783.300048828125,
+      "day_change_pct": 0.33,
+      "war_change_pct": -14.77,
       "dates": [
-        "10/22",
         "10/23",
         "10/26",
         "10/27",
@@ -174,10 +173,10 @@
         "11/30",
         "12/01",
         "12/02",
-        "12/03"
+        "12/03",
+        "12/04"
       ],
       "prices": [
-        4060.4,
         4007.9,
         4038.4,
         4074.6,
@@ -206,16 +205,16 @@
         3665.8,
         3627.7,
         3679.5,
-        3757.9
+        3770.9,
+        3783.3
       ],
-      "updated": "2026-12-04T01:54:07.496456"
+      "updated": "2026-12-05T08:54:27.339547"
     },
     "usd_cny": {
-      "current": 6.664299964904785,
-      "day_change_pct": 0.06,
-      "war_change_pct": -0.81,
+      "current": 6.669300079345703,
+      "day_change_pct": 0.14,
+      "war_change_pct": -0.62,
       "dates": [
-        "10/26",
         "10/27",
         "10/28",
         "10/29",
@@ -244,10 +243,10 @@
         "12/01",
         "12/02",
         "12/03",
-        "12/04"
+        "12/04",
+        "12/05"
       ],
       "prices": [
-        6.68,
         6.67,
         6.67,
         6.67,
@@ -276,16 +275,16 @@
         6.66,
         6.66,
         6.66,
-        6.66
+        6.66,
+        6.67
       ],
-      "updated": "2026-12-04T01:54:07.611896"
+      "updated": "2026-12-05T08:54:27.458925"
     },
     "nat_gas": {
-      "current": 3.7049999237060547,
-      "day_change_pct": 4.31,
-      "war_change_pct": 27.19,
+      "current": 3.5840001106262207,
+      "day_change_pct": -2.05,
+      "war_change_pct": 22.91,
       "dates": [
-        "10/22",
         "10/23",
         "10/26",
         "10/27",
@@ -314,10 +313,10 @@
         "11/30",
         "12/01",
         "12/02",
-        "12/03"
+        "12/03",
+        "12/04"
       ],
       "prices": [
-        2.8,
         2.64,
         2.6,
         2.7,
@@ -346,51 +345,37 @@
         3.38,
         3.48,
         3.55,
-        3.7
+        3.66,
+        3.58
       ],
-      "updated": "2026-12-04T01:54:07.718153"
+      "updated": "2026-12-05T08:54:27.577065"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": 15.76,
-      "change_pct": -1.87,
-      "high": 15.82,
-      "low": 15.55,
-      "volume": 199273
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600026": {
       "name": "中远海能",
-      "price": 17.09,
-      "change_pct": -1.21,
-      "high": 17.1,
-      "low": 16.8,
-      "volume": 81882
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601975": {
       "name": "招商南油",
-      "price": 3.51,
-      "change_pct": -0.85,
-      "high": 3.53,
-      "low": 3.48,
-      "volume": 232838
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600938": {
       "name": "中国海油",
-      "price": 30.3,
-      "change_pct": -1.01,
-      "high": 30.5,
-      "low": 30.27,
-      "volume": 63246
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601857": {
       "name": "中国石油",
-      "price": 12.32,
-      "change_pct": -2.07,
-      "high": 12.51,
-      "low": 12.31,
-      "volume": 211830
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600028": {
       "name": "中国石化",
@@ -439,35 +424,23 @@
     },
     "600893": {
       "name": "航发动力",
-      "price": 34.18,
-      "change_pct": 0.92,
-      "high": 34.2,
-      "low": 33.54,
-      "volume": 39506
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600150": {
       "name": "中国船舶",
-      "price": 35.12,
-      "change_pct": -0.14,
-      "high": 35.34,
-      "low": 34.98,
-      "volume": 85199
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600547": {
       "name": "山东黄金",
-      "price": 24.74,
-      "change_pct": 0.86,
-      "high": 25.04,
-      "low": 24.36,
-      "volume": 233674
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600988": {
       "name": "赤峰黄金",
-      "price": 38.08,
-      "change_pct": 0.79,
-      "high": 39.0,
-      "low": 37.3,
-      "volume": 192666
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600489": {
       "name": "中金黄金",
@@ -517,9 +490,9 @@
         "油價"
       ],
       "action_hits": [
-        "制裁",
         "封鎖",
-        "油價"
+        "油價",
+        "制裁"
       ]
     },
     {
@@ -531,8 +504,8 @@
       "lang": "zh",
       "relevance_score": 64,
       "entity_hits": [
-        "哈马斯",
-        "以军"
+        "以军",
+        "哈马斯"
       ],
       "action_hits": [
         "空袭"
@@ -548,14 +521,14 @@
       "relevance_score": 90,
       "entity_hits": [
         "yemen",
-        "syria",
         "saudi",
-        "houthi"
+        "houthi",
+        "syria"
       ],
       "action_hits": [
-        "attack",
+        "strike",
         "killed",
-        "strike"
+        "attack"
       ]
     },
     {
@@ -567,13 +540,13 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "houthi",
         "saudi",
+        "houthi",
         "riyadh"
       ],
       "action_hits": [
-        "attack",
-        "strike"
+        "strike",
+        "attack"
       ]
     },
     {
@@ -585,13 +558,13 @@
       "lang": "en",
       "relevance_score": 77,
       "entity_hits": [
-        "hamas",
-        "israel"
+        "israel",
+        "hamas"
       ],
       "action_hits": [
-        "attack",
+        "strike",
         "killed",
-        "strike"
+        "attack"
       ]
     },
     {
@@ -604,8 +577,8 @@
       "relevance_score": 70,
       "entity_hits": [
         "yemen",
-        "saudi",
-        "houthi"
+        "houthi",
+        "saudi"
       ],
       "action_hits": [
         "attack"
@@ -620,12 +593,12 @@
       "lang": "en",
       "relevance_score": 63,
       "entity_hits": [
-        "arabian sea",
-        "iran"
+        "iran",
+        "arabian sea"
       ],
       "action_hits": [
-        "shipping",
-        "tanker"
+        "tanker",
+        "shipping"
       ]
     },
     {
@@ -637,12 +610,12 @@
       "lang": "en",
       "relevance_score": 60,
       "entity_hits": [
-        "kuwait",
-        "iran"
+        "iran",
+        "kuwait"
       ],
       "action_hits": [
-        "killed",
-        "strike"
+        "strike",
+        "killed"
       ]
     }
   ],
@@ -721,7 +694,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/5",
         "11/6",
         "11/7",
         "11/8",
@@ -750,7 +722,8 @@
         "12/1",
         "12/2",
         "12/3",
-        "12/4"
+        "12/4",
+        "12/5"
       ],
       "transits": [
         0,
@@ -842,34 +815,27 @@
         21,
         69
       ],
-      "date_label": "12月4日"
+      "date_label": "12月5日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-04",
+      "hormuz_last_date": "2026-12-05",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 53,
+      "vlcc_stale_days": 54,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-04"
+      "routes_date": "2026-12-05"
     }
   },
   "meta": {
-    "report_date": "2026.12.04",
-    "report_date_cn": "2026年12月04日",
-    "war_day": 280,
+    "report_date": "2026.12.05",
+    "report_date_cn": "2026年12月05日",
+    "war_day": 281,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-04T09:54:57.725699+08:00",
-    "generated_at_cn": "2026-12-04 09:54:57 北京时间"
+    "generated_at": "2026-12-05T16:55:04.858564+08:00",
+    "generated_at_cn": "2026-12-05 16:55:04 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-05",
-      "brent": 96.27999877929688,
-      "wti": 91.4800033569336,
-      "gold": 4429.7998046875,
-      "usd_cny": 6.7108001708984375
-    },
     {
       "date": "2026-09-06",
       "brent": 96.27999877929688,
@@ -1492,6 +1458,13 @@
       "wti": 84.30999755859375,
       "gold": 3757.89990234375,
       "usd_cny": 6.664299964904785
+    },
+    {
+      "date": "2026-12-05",
+      "brent": 91.62999725341797,
+      "wti": 83.1500015258789,
+      "gold": 3783.300048828125,
+      "usd_cny": 6.669300079345703
     }
   ]
 }
