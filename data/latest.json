@@ -68,7 +68,7 @@
         92.94,
         91.63
       ],
-      "updated": "2026-12-05T08:54:27.104207"
+      "updated": "2026-12-06T08:40:52.895558"
     },
     "wti": {
       "current": 83.1500015258789,
@@ -138,7 +138,7 @@
         84.36,
         83.15
       ],
-      "updated": "2026-12-05T08:54:27.222785"
+      "updated": "2026-12-06T08:40:53.109077"
     },
     "gold": {
       "current": 3783.300048828125,
@@ -208,7 +208,7 @@
         3770.9,
         3783.3
       ],
-      "updated": "2026-12-05T08:54:27.339547"
+      "updated": "2026-12-06T08:40:53.328989"
     },
     "usd_cny": {
       "current": 6.669300079345703,
@@ -244,7 +244,7 @@
         "12/02",
         "12/03",
         "12/04",
-        "12/05"
+        "12/06"
       ],
       "prices": [
         6.67,
@@ -278,7 +278,7 @@
         6.66,
         6.67
       ],
-      "updated": "2026-12-05T08:54:27.458925"
+      "updated": "2026-12-06T08:40:53.548601"
     },
     "nat_gas": {
       "current": 3.5840001106262207,
@@ -348,131 +348,186 @@
         3.66,
         3.58
       ],
-      "updated": "2026-12-05T08:54:27.577065"
+      "updated": "2026-12-06T08:40:53.758571"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 14.92,
+      "change_pct": -7.1,
+      "high": 15.82,
+      "low": 14.63,
+      "volume": 1367782
     },
     "600026": {
       "name": "中远海能",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 16.1,
+      "change_pct": -6.94,
+      "high": 17.1,
+      "low": 15.81,
+      "volume": 596569
     },
     "601975": {
       "name": "招商南油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 3.33,
+      "change_pct": -5.93,
+      "high": 3.53,
+      "low": 3.31,
+      "volume": 1916346
     },
     "600938": {
       "name": "中国海油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 29.96,
+      "change_pct": -2.12,
+      "high": 30.5,
+      "low": 29.78,
+      "volume": 412318
     },
     "601857": {
       "name": "中国石油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 12.46,
+      "change_pct": -0.95,
+      "high": 12.51,
+      "low": 12.26,
+      "volume": 1156463
     },
     "600028": {
       "name": "中国石化",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 5.73,
+      "change_pct": -1.04,
+      "high": 5.8,
+      "low": 5.68,
+      "volume": 1855266
     },
     "603619": {
       "name": "中曼石油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 16.53,
+      "change_pct": -4.45,
+      "high": 17.24,
+      "low": 16.46,
+      "volume": 150259
     },
     "600759": {
       "name": "洲际油气",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 1.9,
+      "change_pct": 0.53,
+      "high": 1.96,
+      "low": 1.88,
+      "volume": 1103598
     },
     "601808": {
       "name": "中海油服",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 11.98,
+      "change_pct": -2.68,
+      "high": 12.3,
+      "low": 11.93,
+      "volume": 104524
     },
     "002353": {
       "name": "杰瑞股份",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 71.87,
+      "change_pct": -6.33,
+      "high": 79.23,
+      "low": 71.01,
+      "volume": 193852
     },
     "600803": {
       "name": "新奥股份",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 21.38,
+      "change_pct": 0.94,
+      "high": 21.42,
+      "low": 20.98,
+      "volume": 96510
     },
     "600256": {
       "name": "广汇能源",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 6.43,
+      "change_pct": -2.28,
+      "high": 6.57,
+      "low": 6.39,
+      "volume": 887827
     },
     "601919": {
       "name": "中远海控",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 17.92,
+      "change_pct": 0.5,
+      "high": 18.04,
+      "low": 17.8,
+      "volume": 684734
     },
     "600760": {
       "name": "中航沈飞",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 46.3,
+      "change_pct": 0.33,
+      "high": 46.74,
+      "low": 45.68,
+      "volume": 128441
     },
     "600893": {
       "name": "航发动力",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 33.52,
+      "change_pct": -1.03,
+      "high": 34.23,
+      "low": 33.0,
+      "volume": 224610
     },
     "600150": {
       "name": "中国船舶",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 35.45,
+      "change_pct": 0.8,
+      "high": 35.53,
+      "low": 34.6,
+      "volume": 781228
     },
     "600547": {
       "name": "山东黄金",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 23.78,
+      "change_pct": -3.06,
+      "high": 25.04,
+      "low": 23.52,
+      "volume": 658151
     },
     "600988": {
       "name": "赤峰黄金",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 36.3,
+      "change_pct": -3.92,
+      "high": 39.0,
+      "low": 36.15,
+      "volume": 502139
     },
     "600489": {
       "name": "中金黄金",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 17.51,
+      "change_pct": -2.88,
+      "high": 18.49,
+      "low": 17.34,
+      "volume": 760795
     },
     "601088": {
       "name": "中国神华",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 49.66,
+      "change_pct": 0.26,
+      "high": 49.75,
+      "low": 48.86,
+      "volume": 327987
     }
   },
   "sectors": {
     "航运": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": 0.4
     },
     "石油": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": null
     },
     "天然气": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": -5.13
     },
     "军工": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": 0.77
     },
     "黄金": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": -1.83
     }
   },
   "news": [
@@ -491,8 +546,8 @@
       ],
       "action_hits": [
         "封鎖",
-        "油價",
-        "制裁"
+        "制裁",
+        "油價"
       ]
     },
     {
@@ -526,9 +581,27 @@
         "syria"
       ],
       "action_hits": [
-        "strike",
         "killed",
+        "strike",
         "attack"
+      ]
+    },
+    {
+      "source": "BBC中东",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 08:13:55 GMT",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "lang": "en",
+      "relevance_score": 80,
+      "entity_hits": [
+        "idf",
+        "IDF",
+        "hamas"
+      ],
+      "action_hits": [
+        "killed",
+        "strike"
       ]
     },
     {
@@ -551,24 +624,6 @@
     },
     {
       "source": "BBC中东",
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 10:14:08 GMT",
-      "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-      "lang": "en",
-      "relevance_score": 77,
-      "entity_hits": [
-        "israel",
-        "hamas"
-      ],
-      "action_hits": [
-        "strike",
-        "killed",
-        "attack"
-      ]
-    },
-    {
-      "source": "BBC中东",
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
       "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 21:25:49 GMT",
@@ -577,8 +632,8 @@
       "relevance_score": 70,
       "entity_hits": [
         "yemen",
-        "houthi",
-        "saudi"
+        "saudi",
+        "houthi"
       ],
       "action_hits": [
         "attack"
@@ -593,29 +648,12 @@
       "lang": "en",
       "relevance_score": 63,
       "entity_hits": [
-        "iran",
-        "arabian sea"
+        "arabian sea",
+        "iran"
       ],
       "action_hits": [
         "tanker",
         "shipping"
-      ]
-    },
-    {
-      "source": "BBC中东",
-      "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-      "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 21:17:53 GMT",
-      "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-      "lang": "en",
-      "relevance_score": 60,
-      "entity_hits": [
-        "iran",
-        "kuwait"
-      ],
-      "action_hits": [
-        "strike",
-        "killed"
       ]
     }
   ],
@@ -643,9 +681,23 @@
       "current_status": "active_conflict",
       "trend": "stable",
       "confidence": 88,
-      "source_count": 3,
+      "source_count": 2,
       "source": "BBC中文",
       "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
+      "lang": "zh"
+    },
+    {
+      "event_id": "16415adb186c",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "location": "中东地区",
+      "first_seen_time": "2026-11-12T16:00:00+00:00",
+      "last_updated_time": "2026-12-06T08:13:55+00:00",
+      "current_status": "active_conflict",
+      "trend": "stable",
+      "confidence": 80,
+      "source_count": 2,
+      "source": "FT中文网",
+      "link": "https://www.ftchinese.com/story/001111356",
       "lang": "zh"
     },
     {
@@ -661,40 +713,11 @@
       "source": "BBC中东",
       "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "lang": "en"
-    },
-    {
-      "event_id": "6c38b4472114",
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "location": "以色列",
-      "first_seen_time": "2026-11-26T10:14:08+00:00",
-      "last_updated_time": "2026-11-26T10:14:08+00:00",
-      "current_status": "active_conflict",
-      "trend": "stable",
-      "confidence": 77,
-      "source_count": 1,
-      "source": "BBC中东",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-      "lang": "en"
-    },
-    {
-      "event_id": "16415adb186c",
-      "title": "以军再度空袭加沙医院",
-      "location": "中东地区",
-      "first_seen_time": "2026-11-12T16:00:00+00:00",
-      "last_updated_time": "2026-11-12T16:00:00+00:00",
-      "current_status": "active_conflict",
-      "trend": "stable",
-      "confidence": 64,
-      "source_count": 1,
-      "source": "FT中文网",
-      "link": "https://www.ftchinese.com/story/001111356",
-      "lang": "zh"
     }
   ],
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/6",
         "11/7",
         "11/8",
         "11/9",
@@ -723,7 +746,8 @@
         "12/2",
         "12/3",
         "12/4",
-        "12/5"
+        "12/5",
+        "12/6"
       ],
       "transits": [
         0,
@@ -815,34 +839,27 @@
         21,
         69
       ],
-      "date_label": "12月5日"
+      "date_label": "12月6日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-05",
+      "hormuz_last_date": "2026-12-06",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 54,
+      "vlcc_stale_days": 55,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-05"
+      "routes_date": "2026-12-06"
     }
   },
   "meta": {
-    "report_date": "2026.12.05",
-    "report_date_cn": "2026年12月05日",
-    "war_day": 281,
+    "report_date": "2026.12.06",
+    "report_date_cn": "2026年12月06日",
+    "war_day": 282,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-05T16:55:04.858564+08:00",
-    "generated_at_cn": "2026-12-05 16:55:04 北京时间"
+    "generated_at": "2026-12-06T16:41:59.587102+08:00",
+    "generated_at_cn": "2026-12-06 16:41:59 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-06",
-      "brent": 96.27999877929688,
-      "wti": 91.4800033569336,
-      "gold": 4476.60009765625,
-      "usd_cny": 6.7108001708984375
-    },
     {
       "date": "2026-09-07",
       "brent": 96.27999877929688,
@@ -1461,6 +1478,13 @@
     },
     {
       "date": "2026-12-05",
+      "brent": 91.62999725341797,
+      "wti": 83.1500015258789,
+      "gold": 3783.300048828125,
+      "usd_cny": 6.669300079345703
+    },
+    {
+      "date": "2026-12-06",
       "brent": 91.62999725341797,
       "wti": 83.1500015258789,
       "gold": 3783.300048828125,

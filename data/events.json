@@ -22,9 +22,23 @@
     "current_status": "active_conflict",
     "trend": "stable",
     "confidence": 88,
-    "source_count": 3,
+    "source_count": 2,
     "source": "BBC中文",
     "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
+    "lang": "zh"
+  },
+  {
+    "event_id": "16415adb186c",
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "location": "中东地区",
+    "first_seen_time": "2026-11-12T16:00:00+00:00",
+    "last_updated_time": "2026-12-06T08:13:55+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 80,
+    "source_count": 2,
+    "source": "FT中文网",
+    "link": "https://www.ftchinese.com/story/001111356",
     "lang": "zh"
   },
   {
@@ -40,33 +54,5 @@
     "source": "BBC中东",
     "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
     "lang": "en"
-  },
-  {
-    "event_id": "6c38b4472114",
-    "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-    "location": "以色列",
-    "first_seen_time": "2026-11-26T10:14:08+00:00",
-    "last_updated_time": "2026-11-26T10:14:08+00:00",
-    "current_status": "active_conflict",
-    "trend": "stable",
-    "confidence": 77,
-    "source_count": 1,
-    "source": "BBC中东",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-    "lang": "en"
-  },
-  {
-    "event_id": "16415adb186c",
-    "title": "以军再度空袭加沙医院",
-    "location": "中东地区",
-    "first_seen_time": "2026-11-12T16:00:00+00:00",
-    "last_updated_time": "2026-11-12T16:00:00+00:00",
-    "current_status": "active_conflict",
-    "trend": "stable",
-    "confidence": 64,
-    "source_count": 1,
-    "source": "FT中文网",
-    "link": "https://www.ftchinese.com/story/001111356",
-    "lang": "zh"
   }
 ]

@@ -14,8 +14,8 @@
     ],
     "action_hits": [
       "封鎖",
-      "油價",
-      "制裁"
+      "制裁",
+      "油價"
     ]
   },
   {
@@ -49,9 +49,27 @@
       "syria"
     ],
     "action_hits": [
-      "strike",
       "killed",
+      "strike",
       "attack"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 06 Dec 2026 08:13:55 GMT",
+    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "lang": "en",
+    "relevance_score": 80,
+    "entity_hits": [
+      "idf",
+      "IDF",
+      "hamas"
+    ],
+    "action_hits": [
+      "killed",
+      "strike"
     ]
   },
   {
@@ -74,24 +92,6 @@
   },
   {
     "source": "BBC中东",
-    "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 26 Nov 2026 10:14:08 GMT",
-    "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-    "lang": "en",
-    "relevance_score": 77,
-    "entity_hits": [
-      "israel",
-      "hamas"
-    ],
-    "action_hits": [
-      "strike",
-      "killed",
-      "attack"
-    ]
-  },
-  {
-    "source": "BBC中东",
     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
     "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
     "published": "Sun, 29 Nov 2026 21:25:49 GMT",
@@ -100,8 +100,8 @@
     "relevance_score": 70,
     "entity_hits": [
       "yemen",
-      "houthi",
-      "saudi"
+      "saudi",
+      "houthi"
     ],
     "action_hits": [
       "attack"
@@ -116,29 +116,12 @@
     "lang": "en",
     "relevance_score": 63,
     "entity_hits": [
-      "iran",
-      "arabian sea"
+      "arabian sea",
+      "iran"
     ],
     "action_hits": [
       "tanker",
       "shipping"
-    ]
-  },
-  {
-    "source": "BBC中东",
-    "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-    "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 26 Nov 2026 21:17:53 GMT",
-    "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-    "lang": "en",
-    "relevance_score": 60,
-    "entity_hits": [
-      "iran",
-      "kuwait"
-    ],
-    "action_hits": [
-      "strike",
-      "killed"
     ]
   }
 ]
