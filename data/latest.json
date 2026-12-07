@@ -1,11 +1,10 @@
 {
   "markets": {
     "brent": {
-      "current": 91.62999725341797,
-      "day_change_pct": -1.41,
-      "war_change_pct": -6.42,
+      "current": 92.45999908447266,
+      "day_change_pct": 0.91,
+      "war_change_pct": -5.58,
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -34,10 +33,10 @@
         "12/01",
         "12/02",
         "12/03",
-        "12/04"
+        "12/04",
+        "12/07"
       ],
       "prices": [
-        116.72,
         115.81,
         113.88,
         115.32,
@@ -66,16 +65,16 @@
         94.79,
         95.33,
         92.94,
-        91.63
+        91.63,
+        92.46
       ],
-      "updated": "2026-12-06T08:40:52.895558"
+      "updated": "2026-12-07T09:39:35.765400"
     },
     "wti": {
-      "current": 83.1500015258789,
-      "day_change_pct": -1.43,
-      "war_change_pct": -10.62,
+      "current": 83.83000183105469,
+      "day_change_pct": 0.82,
+      "war_change_pct": -9.89,
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -104,10 +103,10 @@
         "12/01",
         "12/02",
         "12/03",
-        "12/04"
+        "12/04",
+        "12/07"
       ],
       "prices": [
-        103.27,
         101.76,
         99.9,
         102.78,
@@ -136,16 +135,16 @@
         86.41,
         86.99,
         84.36,
-        83.15
+        83.15,
+        83.83
       ],
-      "updated": "2026-12-06T08:40:53.109077"
+      "updated": "2026-12-07T09:39:35.878454"
     },
     "gold": {
-      "current": 3783.300048828125,
-      "day_change_pct": 0.33,
-      "war_change_pct": -14.77,
+      "current": 3817.699951171875,
+      "day_change_pct": 0.91,
+      "war_change_pct": -14.0,
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -174,10 +173,10 @@
         "12/01",
         "12/02",
         "12/03",
-        "12/04"
+        "12/04",
+        "12/07"
       ],
       "prices": [
-        4007.9,
         4038.4,
         4074.6,
         4051.6,
@@ -206,14 +205,15 @@
         3627.7,
         3679.5,
         3770.9,
-        3783.3
+        3783.3,
+        3817.7
       ],
-      "updated": "2026-12-06T08:40:53.328989"
+      "updated": "2026-12-07T09:39:35.979495"
     },
     "usd_cny": {
-      "current": 6.669300079345703,
-      "day_change_pct": 0.14,
-      "war_change_pct": -0.62,
+      "current": 6.66540002822876,
+      "day_change_pct": 0.08,
+      "war_change_pct": -0.68,
       "dates": [
         "10/27",
         "10/28",
@@ -244,7 +244,7 @@
         "12/02",
         "12/03",
         "12/04",
-        "12/06"
+        "12/07"
       ],
       "prices": [
         6.67,
@@ -278,14 +278,13 @@
         6.66,
         6.67
       ],
-      "updated": "2026-12-06T08:40:53.548601"
+      "updated": "2026-12-07T09:39:36.096819"
     },
     "nat_gas": {
-      "current": 3.5840001106262207,
-      "day_change_pct": -2.05,
-      "war_change_pct": 22.91,
+      "current": 3.492000102996826,
+      "day_change_pct": -2.57,
+      "war_change_pct": 19.75,
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -314,10 +313,10 @@
         "12/01",
         "12/02",
         "12/03",
-        "12/04"
+        "12/04",
+        "12/07"
       ],
       "prices": [
-        2.64,
         2.6,
         2.7,
         2.82,
@@ -346,188 +345,137 @@
         3.48,
         3.55,
         3.66,
-        3.58
+        3.58,
+        3.49
       ],
-      "updated": "2026-12-06T08:40:53.758571"
+      "updated": "2026-12-07T09:39:36.206207"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": 14.92,
-      "change_pct": -7.1,
-      "high": 15.82,
-      "low": 14.63,
-      "volume": 1367782
+      "price": 15.59,
+      "change_pct": 4.49,
+      "high": 15.62,
+      "low": 14.92,
+      "volume": 928693
     },
     "600026": {
       "name": "中远海能",
-      "price": 16.1,
-      "change_pct": -6.94,
-      "high": 17.1,
-      "low": 15.81,
-      "volume": 596569
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601975": {
       "name": "招商南油",
-      "price": 3.33,
-      "change_pct": -5.93,
-      "high": 3.53,
-      "low": 3.31,
-      "volume": 1916346
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600938": {
       "name": "中国海油",
-      "price": 29.96,
-      "change_pct": -2.12,
-      "high": 30.5,
-      "low": 29.78,
-      "volume": 412318
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601857": {
       "name": "中国石油",
-      "price": 12.46,
-      "change_pct": -0.95,
-      "high": 12.51,
-      "low": 12.26,
-      "volume": 1156463
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600028": {
       "name": "中国石化",
-      "price": 5.73,
-      "change_pct": -1.04,
-      "high": 5.8,
-      "low": 5.68,
-      "volume": 1855266
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "603619": {
       "name": "中曼石油",
-      "price": 16.53,
-      "change_pct": -4.45,
-      "high": 17.24,
-      "low": 16.46,
-      "volume": 150259
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600759": {
       "name": "洲际油气",
-      "price": 1.9,
-      "change_pct": 0.53,
-      "high": 1.96,
-      "low": 1.88,
-      "volume": 1103598
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601808": {
       "name": "中海油服",
-      "price": 11.98,
-      "change_pct": -2.68,
-      "high": 12.3,
-      "low": 11.93,
-      "volume": 104524
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "002353": {
       "name": "杰瑞股份",
-      "price": 71.87,
-      "change_pct": -6.33,
-      "high": 79.23,
-      "low": 71.01,
-      "volume": 193852
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600803": {
       "name": "新奥股份",
-      "price": 21.38,
-      "change_pct": 0.94,
-      "high": 21.42,
-      "low": 20.98,
-      "volume": 96510
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600256": {
       "name": "广汇能源",
-      "price": 6.43,
-      "change_pct": -2.28,
-      "high": 6.57,
-      "low": 6.39,
-      "volume": 887827
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601919": {
       "name": "中远海控",
-      "price": 17.92,
-      "change_pct": 0.5,
-      "high": 18.04,
-      "low": 17.8,
-      "volume": 684734
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600760": {
       "name": "中航沈飞",
-      "price": 46.3,
-      "change_pct": 0.33,
-      "high": 46.74,
-      "low": 45.68,
-      "volume": 128441
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600893": {
       "name": "航发动力",
-      "price": 33.52,
-      "change_pct": -1.03,
-      "high": 34.23,
-      "low": 33.0,
-      "volume": 224610
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600150": {
       "name": "中国船舶",
-      "price": 35.45,
-      "change_pct": 0.8,
-      "high": 35.53,
-      "low": 34.6,
-      "volume": 781228
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600547": {
       "name": "山东黄金",
-      "price": 23.78,
-      "change_pct": -3.06,
-      "high": 25.04,
-      "low": 23.52,
-      "volume": 658151
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600988": {
       "name": "赤峰黄金",
-      "price": 36.3,
-      "change_pct": -3.92,
-      "high": 39.0,
-      "low": 36.15,
-      "volume": 502139
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600489": {
       "name": "中金黄金",
-      "price": 17.51,
-      "change_pct": -2.88,
-      "high": 18.49,
-      "low": 17.34,
-      "volume": 760795
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601088": {
       "name": "中国神华",
-      "price": 49.66,
-      "change_pct": 0.26,
-      "high": 49.75,
-      "low": 48.86,
-      "volume": 327987
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     }
   },
   "sectors": {
     "航运": {
-      "change_pct": 0.4
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "石油": {
-      "change_pct": null
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "天然气": {
-      "change_pct": -5.13
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "军工": {
-      "change_pct": 0.77
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "黄金": {
-      "change_pct": -1.83
+      "change_pct": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     }
   },
   "news": [
@@ -540,14 +488,14 @@
       "lang": "zh",
       "relevance_score": 88,
       "entity_hits": [
+        "油價",
         "伊拉克",
-        "伊朗",
-        "油價"
+        "伊朗"
       ],
       "action_hits": [
         "封鎖",
-        "制裁",
-        "油價"
+        "油價",
+        "制裁"
       ]
     },
     {
@@ -559,8 +507,8 @@
       "lang": "zh",
       "relevance_score": 64,
       "entity_hits": [
-        "以军",
-        "哈马斯"
+        "哈马斯",
+        "以军"
       ],
       "action_hits": [
         "空袭"
@@ -576,22 +524,22 @@
       "relevance_score": 90,
       "entity_hits": [
         "yemen",
+        "syria",
         "saudi",
-        "houthi",
-        "syria"
+        "houthi"
       ],
       "action_hits": [
-        "killed",
         "strike",
-        "attack"
+        "attack",
+        "killed"
       ]
     },
     {
       "source": "BBC中东",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 08:13:55 GMT",
-      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "published": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
@@ -600,43 +548,25 @@
         "hamas"
       ],
       "action_hits": [
-        "killed",
-        "strike"
-      ]
-    },
-    {
-      "source": "BBC中东",
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 06:04:51 GMT",
-      "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-      "lang": "en",
-      "relevance_score": 80,
-      "entity_hits": [
-        "saudi",
-        "houthi",
-        "riyadh"
-      ],
-      "action_hits": [
         "strike",
-        "attack"
+        "killed"
       ]
     },
     {
       "source": "BBC中东",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 21:25:49 GMT",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 18:55:01 GMT",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "lang": "en",
-      "relevance_score": 70,
+      "relevance_score": 67,
       "entity_hits": [
-        "yemen",
-        "saudi",
-        "houthi"
+        "hezbollah",
+        "lebanon"
       ],
       "action_hits": [
-        "attack"
+        "escalat",
+        "launch"
       ]
     },
     {
@@ -652,8 +582,8 @@
         "iran"
       ],
       "action_hits": [
-        "tanker",
-        "shipping"
+        "shipping",
+        "tanker"
       ]
     }
   ],
@@ -667,7 +597,7 @@
       "current_status": "active_conflict",
       "trend": "stable",
       "confidence": 90,
-      "source_count": 2,
+      "source_count": 1,
       "source": "BBC中东",
       "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
       "lang": "en"
@@ -688,10 +618,10 @@
     },
     {
       "event_id": "16415adb186c",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "location": "中东地区",
       "first_seen_time": "2026-11-12T16:00:00+00:00",
-      "last_updated_time": "2026-12-06T08:13:55+00:00",
+      "last_updated_time": "2026-12-06T12:17:02+00:00",
       "current_status": "active_conflict",
       "trend": "stable",
       "confidence": 80,
@@ -701,24 +631,23 @@
       "lang": "zh"
     },
     {
-      "event_id": "292828566d94",
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "location": "沙特阿拉伯",
-      "first_seen_time": "2026-11-27T06:04:51+00:00",
-      "last_updated_time": "2026-11-27T06:04:51+00:00",
-      "current_status": "active_conflict",
-      "trend": "stable",
-      "confidence": 80,
+      "event_id": "7a29daa51db4",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "location": "黎巴嫩",
+      "first_seen_time": "2026-12-05T18:55:01+00:00",
+      "last_updated_time": "2026-12-05T18:55:01+00:00",
+      "current_status": "escalating",
+      "trend": "worsening",
+      "confidence": 67,
       "source_count": 1,
       "source": "BBC中东",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "lang": "en"
     }
   ],
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/7",
         "11/8",
         "11/9",
         "11/10",
@@ -747,7 +676,8 @@
         "12/3",
         "12/4",
         "12/5",
-        "12/6"
+        "12/6",
+        "12/7"
       ],
       "transits": [
         0,
@@ -839,34 +769,27 @@
         21,
         69
       ],
-      "date_label": "12月6日"
+      "date_label": "12月7日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-06",
+      "hormuz_last_date": "2026-12-07",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 55,
+      "vlcc_stale_days": 56,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-06"
+      "routes_date": "2026-12-07"
     }
   },
   "meta": {
-    "report_date": "2026.12.06",
-    "report_date_cn": "2026年12月06日",
-    "war_day": 282,
+    "report_date": "2026.12.07",
+    "report_date_cn": "2026年12月07日",
+    "war_day": 283,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-06T16:41:59.587102+08:00",
-    "generated_at_cn": "2026-12-06 16:41:59 北京时间"
+    "generated_at": "2026-12-07T17:40:13.740394+08:00",
+    "generated_at_cn": "2026-12-07 17:40:13 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-07",
-      "brent": 96.27999877929688,
-      "wti": 91.4800033569336,
-      "gold": 4476.60009765625,
-      "usd_cny": 6.7104997634887695
-    },
     {
       "date": "2026-09-08",
       "brent": 98.13999938964844,
@@ -1489,6 +1412,13 @@
       "wti": 83.1500015258789,
       "gold": 3783.300048828125,
       "usd_cny": 6.669300079345703
+    },
+    {
+      "date": "2026-12-07",
+      "brent": 92.45999908447266,
+      "wti": 83.83000183105469,
+      "gold": 3817.699951171875,
+      "usd_cny": 6.66540002822876
     }
   ]
 }

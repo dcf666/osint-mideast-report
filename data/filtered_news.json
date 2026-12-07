@@ -8,14 +8,14 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
+      "油價",
       "伊拉克",
-      "伊朗",
-      "油價"
+      "伊朗"
     ],
     "action_hits": [
       "封鎖",
-      "制裁",
-      "油價"
+      "油價",
+      "制裁"
     ]
   },
   {
@@ -27,8 +27,8 @@
     "lang": "zh",
     "relevance_score": 64,
     "entity_hits": [
-      "以军",
-      "哈马斯"
+      "哈马斯",
+      "以军"
     ],
     "action_hits": [
       "空袭"
@@ -44,22 +44,22 @@
     "relevance_score": 90,
     "entity_hits": [
       "yemen",
+      "syria",
       "saudi",
-      "houthi",
-      "syria"
+      "houthi"
     ],
     "action_hits": [
-      "killed",
       "strike",
-      "attack"
+      "attack",
+      "killed"
     ]
   },
   {
     "source": "BBC中东",
-    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "title": "Hamas military chief killed in overnight Gaza strike",
     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 08:13:55 GMT",
-    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "published": "Sun, 06 Dec 2026 12:17:02 GMT",
+    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
@@ -68,43 +68,25 @@
       "hamas"
     ],
     "action_hits": [
-      "killed",
-      "strike"
-    ]
-  },
-  {
-    "source": "BBC中东",
-    "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 27 Nov 2026 06:04:51 GMT",
-    "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-    "lang": "en",
-    "relevance_score": 80,
-    "entity_hits": [
-      "saudi",
-      "houthi",
-      "riyadh"
-    ],
-    "action_hits": [
       "strike",
-      "attack"
+      "killed"
     ]
   },
   {
     "source": "BBC中东",
-    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 29 Nov 2026 21:25:49 GMT",
-    "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+    "title": "Hezbollah says it is launching political campaign to defend its existence",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 18:55:01 GMT",
+    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
     "lang": "en",
-    "relevance_score": 70,
+    "relevance_score": 67,
     "entity_hits": [
-      "yemen",
-      "saudi",
-      "houthi"
+      "hezbollah",
+      "lebanon"
     ],
     "action_hits": [
-      "attack"
+      "escalat",
+      "launch"
     ]
   },
   {
@@ -120,8 +102,8 @@
       "iran"
     ],
     "action_hits": [
-      "tanker",
-      "shipping"
+      "shipping",
+      "tanker"
     ]
   }
 ]
