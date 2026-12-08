@@ -13,9 +13,9 @@
       "伊朗"
     ],
     "action_hits": [
-      "封鎖",
       "油價",
-      "制裁"
+      "制裁",
+      "封鎖"
     ]
   },
   {
@@ -44,14 +44,14 @@
     "relevance_score": 90,
     "entity_hits": [
       "yemen",
-      "syria",
       "saudi",
-      "houthi"
+      "houthi",
+      "syria"
     ],
     "action_hits": [
-      "strike",
       "attack",
-      "killed"
+      "killed",
+      "strike"
     ]
   },
   {
@@ -68,8 +68,8 @@
       "hamas"
     ],
     "action_hits": [
-      "strike",
-      "killed"
+      "killed",
+      "strike"
     ]
   },
   {
