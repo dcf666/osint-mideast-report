@@ -15,14 +15,14 @@
   },
   {
     "event_id": "5dcfa38f3480",
-    "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
     "location": "伊朗",
     "first_seen_time": "2026-11-27T03:35:06+00:00",
-    "last_updated_time": "2026-12-02T13:50:57+00:00",
+    "last_updated_time": "2026-12-09T10:33:42+00:00",
     "current_status": "active_conflict",
     "trend": "stable",
     "confidence": 88,
-    "source_count": 2,
+    "source_count": 3,
     "source": "BBC中文",
     "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
     "lang": "zh"
@@ -40,6 +40,20 @@
     "source": "FT中文网",
     "link": "https://www.ftchinese.com/story/001111356",
     "lang": "zh"
+  },
+  {
+    "event_id": "292828566d94",
+    "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+    "location": "沙特阿拉伯",
+    "first_seen_time": "2026-11-27T06:04:51+00:00",
+    "last_updated_time": "2026-11-27T06:04:51+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 80,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
   },
   {
     "event_id": "7a29daa51db4",

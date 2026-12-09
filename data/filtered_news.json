@@ -9,8 +9,8 @@
     "relevance_score": 88,
     "entity_hits": [
       "油價",
-      "伊拉克",
-      "伊朗"
+      "伊朗",
+      "伊拉克"
     ],
     "action_hits": [
       "油價",
@@ -44,14 +44,34 @@
     "relevance_score": 90,
     "entity_hits": [
       "yemen",
-      "saudi",
       "houthi",
-      "syria"
+      "syria",
+      "saudi"
     ],
     "action_hits": [
-      "attack",
+      "strike",
       "killed",
-      "strike"
+      "attack"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 10:33:42 GMT",
+    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+    "lang": "en",
+    "relevance_score": 80,
+    "entity_hits": [
+      "iran",
+      "yemen",
+      "riyadh",
+      "saudi",
+      "houthi"
+    ],
+    "action_hits": [
+      "strike",
+      "attack"
     ]
   },
   {
@@ -64,12 +84,30 @@
     "relevance_score": 80,
     "entity_hits": [
       "idf",
-      "IDF",
-      "hamas"
+      "hamas",
+      "IDF"
     ],
     "action_hits": [
-      "killed",
-      "strike"
+      "strike",
+      "killed"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 27 Nov 2026 06:04:51 GMT",
+    "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
+    "lang": "en",
+    "relevance_score": 80,
+    "entity_hits": [
+      "riyadh",
+      "houthi",
+      "saudi"
+    ],
+    "action_hits": [
+      "strike",
+      "attack"
     ]
   },
   {
@@ -81,8 +119,8 @@
     "lang": "en",
     "relevance_score": 67,
     "entity_hits": [
-      "hezbollah",
-      "lebanon"
+      "lebanon",
+      "hezbollah"
     ],
     "action_hits": [
       "escalat",
@@ -98,8 +136,8 @@
     "lang": "en",
     "relevance_score": 63,
     "entity_hits": [
-      "arabian sea",
-      "iran"
+      "iran",
+      "arabian sea"
     ],
     "action_hits": [
       "shipping",

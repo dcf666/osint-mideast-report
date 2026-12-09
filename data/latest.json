@@ -1,11 +1,10 @@
 {
   "markets": {
     "brent": {
-      "current": 90.66000366210938,
-      "day_change_pct": 0.86,
-      "war_change_pct": -7.41,
+      "current": 88.37000274658203,
+      "day_change_pct": -2.62,
+      "war_change_pct": -12.69,
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -34,10 +33,10 @@
         "12/03",
         "12/04",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
       "prices": [
-        113.88,
         115.32,
         114.88,
         117.64,
@@ -66,16 +65,16 @@
         92.94,
         91.63,
         89.89,
-        90.66
+        90.75,
+        88.37
       ],
-      "updated": "2026-12-08T11:46:17.078604"
+      "updated": "2026-12-09T12:32:32.177435"
     },
     "wti": {
-      "current": 82.4800033569336,
-      "day_change_pct": 1.09,
-      "war_change_pct": -11.34,
+      "current": 82.41999816894531,
+      "day_change_pct": 0.16,
+      "war_change_pct": -14.19,
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -104,10 +103,10 @@
         "12/03",
         "12/04",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
       "prices": [
-        99.9,
         102.78,
         102.0,
         104.12,
@@ -136,16 +135,16 @@
         84.36,
         83.15,
         81.59,
-        82.48
+        82.29,
+        82.42
       ],
-      "updated": "2026-12-08T11:46:17.229969"
+      "updated": "2026-12-09T12:32:32.320648"
     },
     "gold": {
-      "current": 3805.300048828125,
-      "day_change_pct": 0.54,
-      "war_change_pct": -14.28,
+      "current": 3795.300048828125,
+      "day_change_pct": -0.05,
+      "war_change_pct": -14.92,
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -174,10 +173,10 @@
         "12/03",
         "12/04",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
       "prices": [
-        4074.6,
         4051.6,
         4031.4,
         3898.9,
@@ -206,16 +205,16 @@
         3770.9,
         3783.3,
         3784.8,
-        3805.3
+        3797.1,
+        3795.3
       ],
-      "updated": "2026-12-08T11:46:17.366009"
+      "updated": "2026-12-09T12:32:32.501913"
     },
     "usd_cny": {
-      "current": 6.660600185394287,
-      "day_change_pct": -0.14,
-      "war_change_pct": -0.75,
+      "current": 6.663099765777588,
+      "day_change_pct": -0.05,
+      "war_change_pct": -0.71,
       "dates": [
-        "10/28",
         "10/29",
         "10/30",
         "11/02",
@@ -244,10 +243,10 @@
         "12/03",
         "12/04",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
       "prices": [
-        6.67,
         6.67,
         6.66,
         6.66,
@@ -276,16 +275,16 @@
         6.66,
         6.66,
         6.67,
+        6.67,
         6.66
       ],
-      "updated": "2026-12-08T11:46:17.515558"
+      "updated": "2026-12-09T12:32:32.648032"
     },
     "nat_gas": {
-      "current": 3.5980000495910645,
-      "day_change_pct": 3.48,
-      "war_change_pct": 23.39,
+      "current": 3.5350000858306885,
+      "day_change_pct": -2.0,
+      "war_change_pct": 25.27,
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -314,10 +313,10 @@
         "12/03",
         "12/04",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
       "prices": [
-        2.7,
         2.82,
         2.95,
         2.9,
@@ -346,27 +345,22 @@
         3.66,
         3.58,
         3.48,
-        3.6
+        3.61,
+        3.54
       ],
-      "updated": "2026-12-08T11:46:17.650232"
+      "updated": "2026-12-09T12:32:32.816637"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": 16.07,
-      "change_pct": 3.08,
-      "high": 16.19,
-      "low": 15.63,
-      "volume": 874747
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600026": {
       "name": "中远海能",
-      "price": 17.3,
-      "change_pct": 2.13,
-      "high": 17.44,
-      "low": 16.95,
-      "volume": 330674
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "601975": {
       "name": "招商南油",
@@ -380,19 +374,13 @@
     },
     "601857": {
       "name": "中国石油",
-      "price": 12.54,
-      "change_pct": -0.95,
-      "high": 12.65,
-      "low": 12.4,
-      "volume": 981099
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600028": {
       "name": "中国石化",
-      "price": 5.86,
-      "change_pct": null,
-      "high": 5.92,
-      "low": 5.84,
-      "volume": 1464087
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "603619": {
       "name": "中曼石油",
@@ -498,8 +486,8 @@
       "relevance_score": 88,
       "entity_hits": [
         "油價",
-        "伊拉克",
-        "伊朗"
+        "伊朗",
+        "伊拉克"
       ],
       "action_hits": [
         "油價",
@@ -533,14 +521,34 @@
       "relevance_score": 90,
       "entity_hits": [
         "yemen",
-        "saudi",
         "houthi",
-        "syria"
+        "syria",
+        "saudi"
       ],
       "action_hits": [
-        "attack",
+        "strike",
         "killed",
-        "strike"
+        "attack"
+      ]
+    },
+    {
+      "source": "BBC中东",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:33:42 GMT",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "lang": "en",
+      "relevance_score": 80,
+      "entity_hits": [
+        "iran",
+        "yemen",
+        "riyadh",
+        "saudi",
+        "houthi"
+      ],
+      "action_hits": [
+        "strike",
+        "attack"
       ]
     },
     {
@@ -553,12 +561,30 @@
       "relevance_score": 80,
       "entity_hits": [
         "idf",
-        "IDF",
-        "hamas"
+        "hamas",
+        "IDF"
       ],
       "action_hits": [
-        "killed",
-        "strike"
+        "strike",
+        "killed"
+      ]
+    },
+    {
+      "source": "BBC中东",
+      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 27 Nov 2026 06:04:51 GMT",
+      "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
+      "lang": "en",
+      "relevance_score": 80,
+      "entity_hits": [
+        "riyadh",
+        "houthi",
+        "saudi"
+      ],
+      "action_hits": [
+        "strike",
+        "attack"
       ]
     },
     {
@@ -570,8 +596,8 @@
       "lang": "en",
       "relevance_score": 67,
       "entity_hits": [
-        "hezbollah",
-        "lebanon"
+        "lebanon",
+        "hezbollah"
       ],
       "action_hits": [
         "escalat",
@@ -587,8 +613,8 @@
       "lang": "en",
       "relevance_score": 63,
       "entity_hits": [
-        "arabian sea",
-        "iran"
+        "iran",
+        "arabian sea"
       ],
       "action_hits": [
         "shipping",
@@ -613,14 +639,14 @@
     },
     {
       "event_id": "5dcfa38f3480",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "location": "伊朗",
       "first_seen_time": "2026-11-27T03:35:06+00:00",
-      "last_updated_time": "2026-12-02T13:50:57+00:00",
+      "last_updated_time": "2026-12-09T10:33:42+00:00",
       "current_status": "active_conflict",
       "trend": "stable",
       "confidence": 88,
-      "source_count": 2,
+      "source_count": 3,
       "source": "BBC中文",
       "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
       "lang": "zh"
@@ -640,6 +666,20 @@
       "lang": "zh"
     },
     {
+      "event_id": "292828566d94",
+      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+      "location": "沙特阿拉伯",
+      "first_seen_time": "2026-11-27T06:04:51+00:00",
+      "last_updated_time": "2026-11-27T06:04:51+00:00",
+      "current_status": "active_conflict",
+      "trend": "stable",
+      "confidence": 80,
+      "source_count": 1,
+      "source": "BBC中东",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+      "lang": "en"
+    },
+    {
       "event_id": "7a29daa51db4",
       "title": "Hezbollah says it is launching political campaign to defend its existence",
       "location": "黎巴嫩",
@@ -657,7 +697,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/9",
         "11/10",
         "11/11",
         "11/12",
@@ -686,7 +725,8 @@
         "12/5",
         "12/6",
         "12/7",
-        "12/8"
+        "12/8",
+        "12/9"
       ],
       "transits": [
         0,
@@ -778,34 +818,27 @@
         21,
         69
       ],
-      "date_label": "12月8日"
+      "date_label": "12月9日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-08",
+      "hormuz_last_date": "2026-12-09",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 57,
+      "vlcc_stale_days": 58,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-08"
+      "routes_date": "2026-12-09"
     }
   },
   "meta": {
-    "report_date": "2026.12.08",
-    "report_date_cn": "2026年12月08日",
-    "war_day": 284,
+    "report_date": "2026.12.09",
+    "report_date_cn": "2026年12月09日",
+    "war_day": 285,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-08T19:46:58.801068+08:00",
-    "generated_at_cn": "2026-12-08 19:46:58 北京时间"
+    "generated_at": "2026-12-09T20:33:18.938730+08:00",
+    "generated_at_cn": "2026-12-09 20:33:18 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-09",
-      "brent": 98.93000030517578,
-      "wti": 93.94000244140625,
-      "gold": 4435.60009765625,
-      "usd_cny": 6.706699848175049
-    },
     {
       "date": "2026-09-10",
       "brent": 100.44000244140625,
@@ -1428,6 +1461,13 @@
       "wti": 82.4800033569336,
       "gold": 3805.300048828125,
       "usd_cny": 6.660600185394287
+    },
+    {
+      "date": "2026-12-09",
+      "brent": 88.37000274658203,
+      "wti": 82.41999816894531,
+      "gold": 3795.300048828125,
+      "usd_cny": 6.663099765777588
     }
   ]
 }
