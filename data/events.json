@@ -1,19 +1,5 @@
 [
   {
-    "event_id": "a3e38915042c",
-    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "location": "也门",
-    "first_seen_time": "2026-12-03T19:10:57+00:00",
-    "last_updated_time": "2026-12-03T19:10:57+00:00",
-    "current_status": "active_conflict",
-    "trend": "stable",
-    "confidence": 90,
-    "source_count": 1,
-    "source": "BBC中东",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-    "lang": "en"
-  },
-  {
     "event_id": "5dcfa38f3480",
     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
     "location": "伊朗",
@@ -22,7 +8,7 @@
     "current_status": "active_conflict",
     "trend": "stable",
     "confidence": 88,
-    "source_count": 3,
+    "source_count": 2,
     "source": "BBC中文",
     "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
     "lang": "zh"

@@ -8,14 +8,14 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "油價",
       "伊朗",
-      "伊拉克"
+      "伊拉克",
+      "油價"
     ],
     "action_hits": [
-      "油價",
       "制裁",
-      "封鎖"
+      "封鎖",
+      "油價"
     ]
   },
   {
@@ -27,31 +27,11 @@
     "lang": "zh",
     "relevance_score": 64,
     "entity_hits": [
-      "哈马斯",
-      "以军"
+      "以军",
+      "哈马斯"
     ],
     "action_hits": [
       "空袭"
-    ]
-  },
-  {
-    "source": "BBC中东",
-    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 03 Dec 2026 19:10:57 GMT",
-    "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-    "lang": "en",
-    "relevance_score": 90,
-    "entity_hits": [
-      "yemen",
-      "houthi",
-      "syria",
-      "saudi"
-    ],
-    "action_hits": [
-      "strike",
-      "killed",
-      "attack"
     ]
   },
   {
@@ -63,9 +43,9 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "iran",
       "yemen",
       "riyadh",
+      "iran",
       "saudi",
       "houthi"
     ],
@@ -83,9 +63,9 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "idf",
+      "IDF",
       "hamas",
-      "IDF"
+      "idf"
     ],
     "action_hits": [
       "strike",
@@ -101,9 +81,9 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
+      "saudi",
       "riyadh",
-      "houthi",
-      "saudi"
+      "houthi"
     ],
     "action_hits": [
       "strike",
@@ -123,25 +103,8 @@
       "hezbollah"
     ],
     "action_hits": [
-      "escalat",
-      "launch"
-    ]
-  },
-  {
-    "source": "BBC中东",
-    "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 02 Dec 2026 13:50:57 GMT",
-    "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-    "lang": "en",
-    "relevance_score": 63,
-    "entity_hits": [
-      "iran",
-      "arabian sea"
-    ],
-    "action_hits": [
-      "shipping",
-      "tanker"
+      "launch",
+      "escalat"
     ]
   }
 ]
