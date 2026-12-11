@@ -40,19 +40,5 @@
     "source": "BBC中东",
     "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
     "lang": "en"
-  },
-  {
-    "event_id": "7a29daa51db4",
-    "title": "Hezbollah says it is launching political campaign to defend its existence",
-    "location": "黎巴嫩",
-    "first_seen_time": "2026-12-05T18:55:01+00:00",
-    "last_updated_time": "2026-12-05T18:55:01+00:00",
-    "current_status": "escalating",
-    "trend": "worsening",
-    "confidence": 67,
-    "source_count": 1,
-    "source": "BBC中东",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "lang": "en"
   }
 ]

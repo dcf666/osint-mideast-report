@@ -14,8 +14,8 @@
     ],
     "action_hits": [
       "制裁",
-      "封鎖",
-      "油價"
+      "油價",
+      "封鎖"
     ]
   },
   {
@@ -44,10 +44,10 @@
     "relevance_score": 80,
     "entity_hits": [
       "yemen",
-      "riyadh",
-      "iran",
+      "houthi",
       "saudi",
-      "houthi"
+      "iran",
+      "riyadh"
     ],
     "action_hits": [
       "strike",
@@ -63,9 +63,9 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "IDF",
+      "idf",
       "hamas",
-      "idf"
+      "IDF"
     ],
     "action_hits": [
       "strike",
@@ -81,30 +81,13 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "saudi",
+      "houthi",
       "riyadh",
-      "houthi"
+      "saudi"
     ],
     "action_hits": [
       "strike",
       "attack"
-    ]
-  },
-  {
-    "source": "BBC中东",
-    "title": "Hezbollah says it is launching political campaign to defend its existence",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 05 Dec 2026 18:55:01 GMT",
-    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-    "lang": "en",
-    "relevance_score": 67,
-    "entity_hits": [
-      "lebanon",
-      "hezbollah"
-    ],
-    "action_hits": [
-      "launch",
-      "escalat"
     ]
   }
 ]
