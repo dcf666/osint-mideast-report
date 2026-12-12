@@ -1,9 +1,9 @@
 {
   "markets": {
     "brent": {
-      "current": 83.33000183105469,
-      "day_change_pct": -7.6,
-      "war_change_pct": -20.34,
+      "current": 84.7699966430664,
+      "day_change_pct": -6.0,
+      "war_change_pct": -19.79,
       "dates": [
         "10/30",
         "11/02",
@@ -66,14 +66,14 @@
         90.75,
         89.7,
         90.18,
-        83.33
+        84.77
       ],
-      "updated": "2026-12-11T16:14:28.784167"
+      "updated": "2026-12-12T15:29:57.200676"
     },
     "wti": {
-      "current": 76.9000015258789,
-      "day_change_pct": -6.12,
-      "war_change_pct": -23.14,
+      "current": 77.19999694824219,
+      "day_change_pct": -5.75,
+      "war_change_pct": -23.86,
       "dates": [
         "10/30",
         "11/02",
@@ -136,14 +136,14 @@
         82.29,
         82.01,
         81.91,
-        76.9
+        77.2
       ],
-      "updated": "2026-12-11T16:14:28.935883"
+      "updated": "2026-12-12T15:29:57.402543"
     },
     "gold": {
-      "current": 3715.5,
-      "day_change_pct": -0.81,
-      "war_change_pct": -15.73,
+      "current": 3743.699951171875,
+      "day_change_pct": -0.06,
+      "war_change_pct": -13.98,
       "dates": [
         "10/30",
         "11/02",
@@ -206,16 +206,15 @@
         3797.1,
         3801.8,
         3745.8,
-        3715.5
+        3743.7
       ],
-      "updated": "2026-12-11T16:14:29.107388"
+      "updated": "2026-12-12T15:29:57.602343"
     },
     "usd_cny": {
-      "current": 6.670899868011475,
-      "day_change_pct": -0.04,
-      "war_change_pct": -0.52,
+      "current": 6.676199913024902,
+      "day_change_pct": -0.03,
+      "war_change_pct": -0.47,
       "dates": [
-        "11/02",
         "11/03",
         "11/04",
         "11/05",
@@ -244,10 +243,10 @@
         "12/08",
         "12/09",
         "12/10",
-        "12/11"
+        "12/11",
+        "12/12"
       ],
       "prices": [
-        6.66,
         6.65,
         6.67,
         6.67,
@@ -276,14 +275,15 @@
         6.67,
         6.67,
         6.67,
-        6.67
+        6.68,
+        6.68
       ],
-      "updated": "2026-12-11T16:14:29.270206"
+      "updated": "2026-12-12T15:29:57.812869"
     },
     "nat_gas": {
-      "current": 3.996999979019165,
-      "day_change_pct": 0.58,
-      "war_change_pct": 41.19,
+      "current": 3.9709999561309814,
+      "day_change_pct": -0.08,
+      "war_change_pct": 37.12,
       "dates": [
         "10/30",
         "11/02",
@@ -346,9 +346,9 @@
         3.61,
         3.65,
         3.97,
-        4.0
+        3.97
       ],
-      "updated": "2026-12-11T16:14:29.484580"
+      "updated": "2026-12-12T15:29:58.052871"
     }
   },
   "stocks": {
@@ -540,14 +540,14 @@
       "lang": "zh",
       "relevance_score": 88,
       "entity_hits": [
+        "油價",
         "伊朗",
-        "伊拉克",
-        "油價"
+        "伊拉克"
       ],
       "action_hits": [
+        "封鎖",
         "制裁",
-        "油價",
-        "封鎖"
+        "油價"
       ]
     },
     {
@@ -559,8 +559,8 @@
       "lang": "zh",
       "relevance_score": 64,
       "entity_hits": [
-        "以军",
-        "哈马斯"
+        "哈马斯",
+        "以军"
       ],
       "action_hits": [
         "空袭"
@@ -575,15 +575,15 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "yemen",
-        "houthi",
         "saudi",
+        "houthi",
         "iran",
+        "yemen",
         "riyadh"
       ],
       "action_hits": [
-        "strike",
-        "attack"
+        "attack",
+        "strike"
       ]
     },
     {
@@ -595,13 +595,13 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "idf",
         "hamas",
+        "idf",
         "IDF"
       ],
       "action_hits": [
-        "strike",
-        "killed"
+        "killed",
+        "strike"
       ]
     },
     {
@@ -613,13 +613,13 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
+        "saudi",
         "houthi",
-        "riyadh",
-        "saudi"
+        "riyadh"
       ],
       "action_hits": [
-        "strike",
-        "attack"
+        "attack",
+        "strike"
       ]
     }
   ],
@@ -670,7 +670,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/12",
         "11/13",
         "11/14",
         "11/15",
@@ -699,7 +698,8 @@
         "12/8",
         "12/9",
         "12/10",
-        "12/11"
+        "12/11",
+        "12/12"
       ],
       "transits": [
         0,
@@ -791,34 +791,27 @@
         21,
         69
       ],
-      "date_label": "12月11日"
+      "date_label": "12月12日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-11",
+      "hormuz_last_date": "2026-12-12",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 60,
+      "vlcc_stale_days": 61,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-11"
+      "routes_date": "2026-12-12"
     }
   },
   "meta": {
-    "report_date": "2026.12.11",
-    "report_date_cn": "2026年12月11日",
-    "war_day": 287,
+    "report_date": "2026.12.12",
+    "report_date_cn": "2026年12月12日",
+    "war_day": 288,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-12T00:15:55.908052+08:00",
-    "generated_at_cn": "2026-12-12 00:15:55 北京时间"
+    "generated_at": "2026-12-12T23:31:15.302881+08:00",
+    "generated_at_cn": "2026-12-12 23:31:15 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-12",
-      "brent": 104.61000061035156,
-      "wti": 100.05000305175781,
-      "gold": 4366.2001953125,
-      "usd_cny": 6.707499980926514
-    },
     {
       "date": "2026-09-13",
       "brent": 104.61000061035156,
@@ -1441,6 +1434,13 @@
       "wti": 76.9000015258789,
       "gold": 3715.5,
       "usd_cny": 6.670899868011475
+    },
+    {
+      "date": "2026-12-12",
+      "brent": 84.7699966430664,
+      "wti": 77.19999694824219,
+      "gold": 3743.699951171875,
+      "usd_cny": 6.676199913024902
     }
   ]
 }
