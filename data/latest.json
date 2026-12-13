@@ -1,9 +1,9 @@
 {
   "markets": {
     "brent": {
-      "current": 84.7699966430664,
-      "day_change_pct": -6.0,
-      "war_change_pct": -19.79,
+      "current": 83.04000091552734,
+      "day_change_pct": -7.92,
+      "war_change_pct": -21.42,
       "dates": [
         "10/30",
         "11/02",
@@ -66,9 +66,9 @@
         90.75,
         89.7,
         90.18,
-        84.77
+        83.04
       ],
-      "updated": "2026-12-12T15:29:57.200676"
+      "updated": "2026-12-13T14:18:02.056481"
     },
     "wti": {
       "current": 77.19999694824219,
@@ -138,7 +138,7 @@
         81.91,
         77.2
       ],
-      "updated": "2026-12-12T15:29:57.402543"
+      "updated": "2026-12-13T14:18:02.296583"
     },
     "gold": {
       "current": 3743.699951171875,
@@ -208,7 +208,7 @@
         3745.8,
         3743.7
       ],
-      "updated": "2026-12-12T15:29:57.602343"
+      "updated": "2026-12-13T14:18:02.477965"
     },
     "usd_cny": {
       "current": 6.676199913024902,
@@ -244,7 +244,7 @@
         "12/09",
         "12/10",
         "12/11",
-        "12/12"
+        "12/13"
       ],
       "prices": [
         6.65,
@@ -278,7 +278,7 @@
         6.68,
         6.68
       ],
-      "updated": "2026-12-12T15:29:57.812869"
+      "updated": "2026-12-13T14:18:02.669780"
     },
     "nat_gas": {
       "current": 3.9709999561309814,
@@ -348,7 +348,7 @@
         3.97,
         3.97
       ],
-      "updated": "2026-12-12T15:29:58.052871"
+      "updated": "2026-12-13T14:18:02.868111"
     }
   },
   "stocks": {
@@ -540,14 +540,14 @@
       "lang": "zh",
       "relevance_score": 88,
       "entity_hits": [
+        "伊拉克",
         "油價",
-        "伊朗",
-        "伊拉克"
+        "伊朗"
       ],
       "action_hits": [
-        "封鎖",
         "制裁",
-        "油價"
+        "油價",
+        "封鎖"
       ]
     },
     {
@@ -575,15 +575,15 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "saudi",
-        "houthi",
+        "riyadh",
         "iran",
-        "yemen",
-        "riyadh"
+        "houthi",
+        "saudi",
+        "yemen"
       ],
       "action_hits": [
-        "attack",
-        "strike"
+        "strike",
+        "attack"
       ]
     },
     {
@@ -596,8 +596,8 @@
       "relevance_score": 80,
       "entity_hits": [
         "hamas",
-        "idf",
-        "IDF"
+        "IDF",
+        "idf"
       ],
       "action_hits": [
         "killed",
@@ -613,13 +613,13 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "saudi",
         "houthi",
-        "riyadh"
+        "riyadh",
+        "saudi"
       ],
       "action_hits": [
-        "attack",
-        "strike"
+        "strike",
+        "attack"
       ]
     }
   ],
@@ -670,7 +670,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/13",
         "11/14",
         "11/15",
         "11/16",
@@ -699,7 +698,8 @@
         "12/9",
         "12/10",
         "12/11",
-        "12/12"
+        "12/12",
+        "12/13"
       ],
       "transits": [
         0,
@@ -791,34 +791,27 @@
         21,
         69
       ],
-      "date_label": "12月12日"
+      "date_label": "12月13日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-12",
+      "hormuz_last_date": "2026-12-13",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 61,
+      "vlcc_stale_days": 62,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-12"
+      "routes_date": "2026-12-13"
     }
   },
   "meta": {
-    "report_date": "2026.12.12",
-    "report_date_cn": "2026年12月12日",
-    "war_day": 288,
+    "report_date": "2026.12.13",
+    "report_date_cn": "2026年12月13日",
+    "war_day": 289,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-12T23:31:15.302881+08:00",
-    "generated_at_cn": "2026-12-12 23:31:15 北京时间"
+    "generated_at": "2026-12-13T22:19:21.622492+08:00",
+    "generated_at_cn": "2026-12-13 22:19:21 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-13",
-      "brent": 104.61000061035156,
-      "wti": 100.05000305175781,
-      "gold": 4408.89990234375,
-      "usd_cny": 6.707600116729736
-    },
     {
       "date": "2026-09-14",
       "brent": 106.77999877929688,
@@ -1438,6 +1431,13 @@
     {
       "date": "2026-12-12",
       "brent": 84.7699966430664,
+      "wti": 77.19999694824219,
+      "gold": 3743.699951171875,
+      "usd_cny": 6.676199913024902
+    },
+    {
+      "date": "2026-12-13",
+      "brent": 83.04000091552734,
       "wti": 77.19999694824219,
       "gold": 3743.699951171875,
       "usd_cny": 6.676199913024902
