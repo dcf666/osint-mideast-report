@@ -13,9 +13,9 @@
       "伊朗"
     ],
     "action_hits": [
-      "制裁",
       "油價",
-      "封鎖"
+      "封鎖",
+      "制裁"
     ]
   },
   {
@@ -43,32 +43,14 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "riyadh",
       "iran",
-      "houthi",
+      "yemen",
+      "riyadh",
       "saudi",
-      "yemen"
+      "houthi"
     ],
     "action_hits": [
-      "strike",
-      "attack"
-    ]
-  },
-  {
-    "source": "BBC中东",
-    "title": "Hamas military chief killed in overnight Gaza strike",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 12:17:02 GMT",
-    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "lang": "en",
-    "relevance_score": 80,
-    "entity_hits": [
-      "hamas",
-      "IDF",
-      "idf"
-    ],
-    "action_hits": [
-      "killed",
+      "attack",
       "strike"
     ]
   },
@@ -81,13 +63,13 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "houthi",
+      "saudi",
       "riyadh",
-      "saudi"
+      "houthi"
     ],
     "action_hits": [
-      "strike",
-      "attack"
+      "attack",
+      "strike"
     ]
   }
 ]

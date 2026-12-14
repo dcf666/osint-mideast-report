@@ -14,20 +14,6 @@
     "lang": "zh"
   },
   {
-    "event_id": "16415adb186c",
-    "title": "Hamas military chief killed in overnight Gaza strike",
-    "location": "中东地区",
-    "first_seen_time": "2026-11-12T16:00:00+00:00",
-    "last_updated_time": "2026-12-06T12:17:02+00:00",
-    "current_status": "active_conflict",
-    "trend": "stable",
-    "confidence": 80,
-    "source_count": 2,
-    "source": "FT中文网",
-    "link": "https://www.ftchinese.com/story/001111356",
-    "lang": "zh"
-  },
-  {
     "event_id": "292828566d94",
     "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
     "location": "沙特阿拉伯",
@@ -40,5 +26,19 @@
     "source": "BBC中东",
     "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
     "lang": "en"
+  },
+  {
+    "event_id": "16415adb186c",
+    "title": "以军再度空袭加沙医院",
+    "location": "中东地区",
+    "first_seen_time": "2026-11-12T16:00:00+00:00",
+    "last_updated_time": "2026-11-12T16:00:00+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 64,
+    "source_count": 1,
+    "source": "FT中文网",
+    "link": "https://www.ftchinese.com/story/001111356",
+    "lang": "zh"
   }
 ]
