@@ -1,11 +1,10 @@
 {
   "markets": {
     "brent": {
-      "current": 85.36000061035156,
-      "day_change_pct": 0.7,
-      "war_change_pct": -19.23,
+      "current": 81.77999877929688,
+      "day_change_pct": -3.54,
+      "war_change_pct": -24.8,
       "dates": [
-        "11/02",
         "11/03",
         "11/04",
         "11/05",
@@ -34,10 +33,10 @@
         "12/09",
         "12/10",
         "12/11",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "prices": [
-        104.77,
         103.6,
         94.62,
         98.29,
@@ -66,16 +65,16 @@
         89.7,
         90.18,
         84.77,
-        85.36
+        84.78,
+        81.78
       ],
-      "updated": "2026-12-14T15:27:07.475815"
+      "updated": "2026-12-15T20:08:08.015780"
     },
     "wti": {
-      "current": 78.0,
-      "day_change_pct": 1.04,
-      "war_change_pct": -23.07,
+      "current": 76.08000183105469,
+      "day_change_pct": -1.86,
+      "war_change_pct": -28.11,
       "dates": [
-        "11/02",
         "11/03",
         "11/04",
         "11/05",
@@ -104,10 +103,10 @@
         "12/09",
         "12/10",
         "12/11",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "prices": [
-        96.46,
         96.09,
         88.12,
         90.52,
@@ -136,16 +135,16 @@
         82.01,
         81.91,
         77.2,
-        78.0
+        77.52,
+        76.08
       ],
-      "updated": "2026-12-14T15:27:07.558994"
+      "updated": "2026-12-15T20:08:08.168257"
     },
     "gold": {
-      "current": 3700.60009765625,
-      "day_change_pct": -1.15,
-      "war_change_pct": -14.97,
+      "current": 3735.60009765625,
+      "day_change_pct": 1.25,
+      "war_change_pct": -13.78,
       "dates": [
-        "11/02",
         "11/03",
         "11/04",
         "11/05",
@@ -174,10 +173,10 @@
         "12/09",
         "12/10",
         "12/11",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "prices": [
-        3969.6,
         3940.4,
         4073.0,
         4113.5,
@@ -206,16 +205,16 @@
         3801.8,
         3745.8,
         3743.7,
-        3700.6
+        3689.6,
+        3735.6
       ],
-      "updated": "2026-12-14T15:27:07.645136"
+      "updated": "2026-12-15T20:08:08.363414"
     },
     "usd_cny": {
-      "current": 6.683300018310547,
-      "day_change_pct": 0.08,
-      "war_change_pct": -0.37,
+      "current": 6.699900150299072,
+      "day_change_pct": 0.33,
+      "war_change_pct": -0.12,
       "dates": [
-        "11/03",
         "11/04",
         "11/05",
         "11/06",
@@ -244,10 +243,10 @@
         "12/09",
         "12/10",
         "12/11",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "prices": [
-        6.65,
         6.67,
         6.67,
         6.69,
@@ -276,16 +275,16 @@
         6.67,
         6.67,
         6.68,
-        6.68
+        6.68,
+        6.7
       ],
-      "updated": "2026-12-14T15:27:07.741518"
+      "updated": "2026-12-15T20:08:08.537962"
     },
     "nat_gas": {
-      "current": 3.88700008392334,
-      "day_change_pct": -2.12,
-      "war_change_pct": 34.22,
+      "current": 3.8420000076293945,
+      "day_change_pct": -2.46,
+      "war_change_pct": 31.62,
       "dates": [
-        "11/02",
         "11/03",
         "11/04",
         "11/05",
@@ -314,10 +313,10 @@
         "12/09",
         "12/10",
         "12/11",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "prices": [
-        2.86,
         2.89,
         2.96,
         2.95,
@@ -346,188 +345,189 @@
         3.65,
         3.97,
         3.97,
-        3.89
+        3.94,
+        3.84
       ],
-      "updated": "2026-12-14T15:27:07.839170"
+      "updated": "2026-12-15T20:08:08.699660"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": 15.16,
-      "change_pct": -2.45,
-      "high": 15.37,
-      "low": 14.81,
-      "volume": 856143
+      "price": 14.53,
+      "change_pct": -4.16,
+      "high": 14.74,
+      "low": 14.1,
+      "volume": 1509742
     },
     "600026": {
       "name": "中远海能",
-      "price": 16.16,
-      "change_pct": -2.36,
-      "high": 16.37,
-      "low": 15.61,
-      "volume": 490109
+      "price": 15.45,
+      "change_pct": -4.39,
+      "high": 15.7,
+      "low": 15.11,
+      "volume": 723088
     },
     "601975": {
       "name": "招商南油",
       "price": 3.45,
-      "change_pct": 0.58,
-      "high": 3.47,
-      "low": 3.37,
-      "volume": 1051807
+      "change_pct": null,
+      "high": 3.48,
+      "low": 3.35,
+      "volume": 1800670
     },
     "600938": {
       "name": "中国海油",
-      "price": 29.26,
-      "change_pct": 1.53,
-      "high": 29.35,
-      "low": 28.29,
-      "volume": 611848
+      "price": 29.4,
+      "change_pct": 0.48,
+      "high": 29.52,
+      "low": 28.96,
+      "volume": 272405
     },
     "601857": {
       "name": "中国石油",
-      "price": 11.9,
-      "change_pct": -1.33,
-      "high": 12.04,
-      "low": 11.67,
-      "volume": 1541665
+      "price": 12.09,
+      "change_pct": 1.6,
+      "high": 12.2,
+      "low": 11.84,
+      "volume": 1225021
     },
     "600028": {
       "name": "中国石化",
-      "price": 5.73,
-      "change_pct": 2.32,
-      "high": 5.75,
-      "low": 5.53,
-      "volume": 2888644
+      "price": 5.68,
+      "change_pct": -0.87,
+      "high": 5.76,
+      "low": 5.68,
+      "volume": 1311625
     },
     "603619": {
       "name": "中曼石油",
-      "price": 16.96,
-      "change_pct": 1.44,
-      "high": 16.99,
-      "low": 16.48,
-      "volume": 95813
+      "price": 16.95,
+      "change_pct": -0.06,
+      "high": 17.07,
+      "low": 16.65,
+      "volume": 71923
     },
     "600759": {
       "name": "洲际油气",
-      "price": 1.86,
-      "change_pct": null,
-      "high": 1.88,
-      "low": 1.84,
-      "volume": 486685
+      "price": 1.84,
+      "change_pct": -1.08,
+      "high": 1.87,
+      "low": 1.83,
+      "volume": 459459
     },
     "601808": {
       "name": "中海油服",
-      "price": 12.72,
-      "change_pct": 0.63,
-      "high": 12.8,
-      "low": 12.51,
-      "volume": 95476
+      "price": 12.69,
+      "change_pct": -0.24,
+      "high": 12.75,
+      "low": 12.6,
+      "volume": 68413
     },
     "002353": {
       "name": "杰瑞股份",
-      "price": 72.91,
-      "change_pct": 0.94,
-      "high": 74.48,
-      "low": 71.9,
-      "volume": 96217
+      "price": 74.68,
+      "change_pct": 2.43,
+      "high": 75.28,
+      "low": 70.07,
+      "volume": 139391
     },
     "600803": {
       "name": "新奥股份",
-      "price": 21.43,
-      "change_pct": -1.43,
-      "high": 21.69,
-      "low": 20.7,
-      "volume": 196958
+      "price": 21.42,
+      "change_pct": -0.05,
+      "high": 21.74,
+      "low": 21.2,
+      "volume": 126315
     },
     "600256": {
       "name": "广汇能源",
-      "price": 7.41,
-      "change_pct": 2.21,
-      "high": 7.44,
-      "low": 7.12,
-      "volume": 1603328
+      "price": 7.45,
+      "change_pct": 0.54,
+      "high": 7.5,
+      "low": 7.34,
+      "volume": 1030638
     },
     "601919": {
       "name": "中远海控",
-      "price": 17.39,
-      "change_pct": -0.17,
-      "high": 17.49,
-      "low": 17.12,
-      "volume": 754044
+      "price": 17.43,
+      "change_pct": 0.23,
+      "high": 17.47,
+      "low": 17.22,
+      "volume": 562920
     },
     "600760": {
       "name": "中航沈飞",
-      "price": 42.0,
-      "change_pct": 0.31,
-      "high": 42.65,
-      "low": 41.67,
-      "volume": 141717
+      "price": 42.27,
+      "change_pct": 0.64,
+      "high": 42.79,
+      "low": 41.78,
+      "volume": 135806
     },
     "600893": {
       "name": "航发动力",
-      "price": 32.66,
-      "change_pct": 0.46,
-      "high": 33.49,
-      "low": 32.51,
-      "volume": 187131
+      "price": 32.54,
+      "change_pct": -0.37,
+      "high": 32.78,
+      "low": 32.31,
+      "volume": 97959
     },
     "600150": {
       "name": "中国船舶",
-      "price": 36.87,
-      "change_pct": 3.1,
-      "high": 37.1,
-      "low": 35.56,
-      "volume": 828617
+      "price": 36.14,
+      "change_pct": -1.98,
+      "high": 36.82,
+      "low": 36.02,
+      "volume": 545389
     },
     "600547": {
       "name": "山东黄金",
-      "price": 24.9,
-      "change_pct": 2.55,
-      "high": 25.3,
-      "low": 24.37,
-      "volume": 515221
+      "price": 24.71,
+      "change_pct": -0.76,
+      "high": 24.96,
+      "low": 24.54,
+      "volume": 297794
     },
     "600988": {
       "name": "赤峰黄金",
-      "price": 39.17,
-      "change_pct": 0.44,
-      "high": 40.6,
-      "low": 38.31,
-      "volume": 480149
+      "price": 39.2,
+      "change_pct": 0.08,
+      "high": 39.6,
+      "low": 38.51,
+      "volume": 267328
     },
     "600489": {
       "name": "中金黄金",
-      "price": 18.88,
-      "change_pct": 1.56,
-      "high": 19.08,
-      "low": 18.65,
-      "volume": 513354
+      "price": 18.91,
+      "change_pct": 0.16,
+      "high": 19.07,
+      "low": 18.67,
+      "volume": 339926
     },
     "601088": {
       "name": "中国神华",
-      "price": 49.62,
-      "change_pct": -1.63,
-      "high": 50.2,
-      "low": 49.27,
-      "volume": 312244
+      "price": 49.91,
+      "change_pct": 0.58,
+      "high": 50.5,
+      "low": 49.42,
+      "volume": 268749
     }
   },
   "sectors": {
     "航运": {
-      "change_pct": -0.2
+      "change_pct": -0.11
     },
     "石油": {
       "change_pct": null
     },
     "天然气": {
-      "change_pct": 0.93
+      "change_pct": 0.36
     },
     "军工": {
-      "change_pct": 0.89
+      "change_pct": -2.15
     },
     "黄金": {
-      "change_pct": 0.34
+      "change_pct": -0.24
     }
   },
   "news": [
@@ -540,9 +540,9 @@
       "lang": "zh",
       "relevance_score": 88,
       "entity_hits": [
-        "伊拉克",
         "油價",
-        "伊朗"
+        "伊朗",
+        "伊拉克"
       ],
       "action_hits": [
         "油價",
@@ -559,8 +559,8 @@
       "lang": "zh",
       "relevance_score": 64,
       "entity_hits": [
-        "哈马斯",
-        "以军"
+        "以军",
+        "哈马斯"
       ],
       "action_hits": [
         "空袭"
@@ -575,11 +575,11 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "iran",
-        "yemen",
         "riyadh",
         "saudi",
-        "houthi"
+        "yemen",
+        "houthi",
+        "iran"
       ],
       "action_hits": [
         "attack",
@@ -595,9 +595,9 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
+        "houthi",
         "saudi",
-        "riyadh",
-        "houthi"
+        "riyadh"
       ],
       "action_hits": [
         "attack",
@@ -652,7 +652,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/15",
         "11/16",
         "11/17",
         "11/18",
@@ -681,7 +680,8 @@
         "12/11",
         "12/12",
         "12/13",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "transits": [
         0,
@@ -773,34 +773,27 @@
         21,
         69
       ],
-      "date_label": "12月14日"
+      "date_label": "12月15日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-14",
+      "hormuz_last_date": "2026-12-15",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 63,
+      "vlcc_stale_days": 64,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-14"
+      "routes_date": "2026-12-15"
     }
   },
   "meta": {
-    "report_date": "2026.12.14",
-    "report_date_cn": "2026年12月14日",
-    "war_day": 290,
+    "report_date": "2026.12.15",
+    "report_date_cn": "2026年12月15日",
+    "war_day": 291,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-14T23:28:16.152688+08:00",
-    "generated_at_cn": "2026-12-14 23:28:16 北京时间"
+    "generated_at": "2026-12-16T04:09:04.700126+08:00",
+    "generated_at_cn": "2026-12-16 04:09:04 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-15",
-      "brent": 107.2300033569336,
-      "wti": 103.06999969482422,
-      "gold": 4335.2001953125,
-      "usd_cny": 6.711100101470947
-    },
     {
       "date": "2026-09-16",
       "brent": 107.95999908447266,
@@ -1423,6 +1416,13 @@
       "wti": 78.0,
       "gold": 3700.60009765625,
       "usd_cny": 6.683300018310547
+    },
+    {
+      "date": "2026-12-15",
+      "brent": 81.77999877929688,
+      "wti": 76.08000183105469,
+      "gold": 3735.60009765625,
+      "usd_cny": 6.699900150299072
     }
   ]
 }
