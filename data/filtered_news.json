@@ -8,13 +8,13 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "油價",
       "伊朗",
+      "油價",
       "伊拉克"
     ],
     "action_hits": [
-      "油價",
       "封鎖",
+      "油價",
       "制裁"
     ]
   },
@@ -43,11 +43,11 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "riyadh",
+      "iran",
       "saudi",
-      "yemen",
       "houthi",
-      "iran"
+      "riyadh",
+      "yemen"
     ],
     "action_hits": [
       "attack",
@@ -64,8 +64,8 @@
     "relevance_score": 80,
     "entity_hits": [
       "houthi",
-      "saudi",
-      "riyadh"
+      "riyadh",
+      "saudi"
     ],
     "action_hits": [
       "attack",
