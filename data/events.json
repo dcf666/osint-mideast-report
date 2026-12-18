@@ -1,14 +1,14 @@
 [
   {
     "event_id": "5dcfa38f3480",
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
     "location": "伊朗",
     "first_seen_time": "2026-11-27T03:35:06+00:00",
-    "last_updated_time": "2026-12-09T10:33:42+00:00",
+    "last_updated_time": "2026-11-27T03:35:06+00:00",
     "current_status": "active_conflict",
     "trend": "stable",
     "confidence": 88,
-    "source_count": 2,
+    "source_count": 1,
     "source": "BBC中文",
     "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
     "lang": "zh"
