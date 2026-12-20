@@ -13,9 +13,9 @@
       "伊朗"
     ],
     "action_hits": [
-      "油價",
+      "制裁",
       "封鎖",
-      "制裁"
+      "油價"
     ]
   },
   {
@@ -43,9 +43,9 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "houthi",
+      "riyadh",
       "saudi",
-      "riyadh"
+      "houthi"
     ],
     "action_hits": [
       "attack",
