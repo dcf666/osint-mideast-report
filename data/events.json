@@ -28,6 +28,34 @@
     "lang": "en"
   },
   {
+    "event_id": "672941cd15a6",
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "location": "以色列",
+    "first_seen_time": "2026-12-21T22:44:35+00:00",
+    "last_updated_time": "2026-12-21T22:44:35+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 67,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
+  },
+  {
+    "event_id": "572deedf4a8a",
+    "title": "Hormuz ship attacks reach new weekly record",
+    "location": "霍尔木兹海峡",
+    "first_seen_time": "2026-12-21T14:02:10+00:00",
+    "last_updated_time": "2026-12-21T14:02:10+00:00",
+    "current_status": "active_conflict",
+    "trend": "worsening",
+    "confidence": 66,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
+  },
+  {
     "event_id": "16415adb186c",
     "title": "以军再度空袭加沙医院",
     "location": "中东地区",

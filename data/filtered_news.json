@@ -13,9 +13,9 @@
       "伊朗"
     ],
     "action_hits": [
-      "封鎖",
       "制裁",
-      "油價"
+      "油價",
+      "封鎖"
     ]
   },
   {
@@ -43,12 +43,46 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "riyadh",
+      "saudi",
       "houthi",
-      "saudi"
+      "riyadh"
     ],
     "action_hits": [
       "strike",
+      "attack"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 21 Dec 2026 22:44:35 GMT",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "lang": "en",
+    "relevance_score": 67,
+    "entity_hits": [
+      "hamas",
+      "israel"
+    ],
+    "action_hits": [
+      "strike",
+      "killed"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Hormuz ship attacks reach new weekly record",
+    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 21 Dec 2026 14:02:10 GMT",
+    "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
+    "lang": "en",
+    "relevance_score": 66,
+    "entity_hits": [
+      "hormuz",
+      "strait"
+    ],
+    "action_hits": [
+      "tanker",
       "attack"
     ]
   }
