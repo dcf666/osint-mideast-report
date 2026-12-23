@@ -1,14 +1,28 @@
 [
   {
+    "event_id": "a125b0e20564",
+    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "location": "也门",
+    "first_seen_time": "2026-12-22T17:11:51+00:00",
+    "last_updated_time": "2026-12-22T17:11:51+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 100,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
+  },
+  {
     "event_id": "5dcfa38f3480",
-    "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
+    "title": "Iran blames US for deadly drone strike in Iraq",
     "location": "伊朗",
     "first_seen_time": "2026-11-27T03:35:06+00:00",
-    "last_updated_time": "2026-11-27T03:35:06+00:00",
+    "last_updated_time": "2026-12-22T12:47:13+00:00",
     "current_status": "active_conflict",
     "trend": "stable",
     "confidence": 88,
-    "source_count": 1,
+    "source_count": 2,
     "source": "BBC中文",
     "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
     "lang": "zh"
@@ -28,6 +42,20 @@
     "lang": "en"
   },
   {
+    "event_id": "fbb58c9833d4",
+    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+    "location": "霍尔木兹海峡",
+    "first_seen_time": "2026-12-22T13:57:59+00:00",
+    "last_updated_time": "2026-12-22T13:57:59+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 70,
+    "source_count": 2,
+    "source": "BBC中文",
+    "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+    "lang": "zh"
+  },
+  {
     "event_id": "672941cd15a6",
     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "location": "以色列",
@@ -39,20 +67,6 @@
     "source_count": 1,
     "source": "BBC中东",
     "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "lang": "en"
-  },
-  {
-    "event_id": "572deedf4a8a",
-    "title": "Hormuz ship attacks reach new weekly record",
-    "location": "霍尔木兹海峡",
-    "first_seen_time": "2026-12-21T14:02:10+00:00",
-    "last_updated_time": "2026-12-21T14:02:10+00:00",
-    "current_status": "active_conflict",
-    "trend": "worsening",
-    "confidence": 66,
-    "source_count": 1,
-    "source": "BBC中东",
-    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
     "lang": "en"
   },
   {

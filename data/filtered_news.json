@@ -8,14 +8,31 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "伊拉克",
       "油價",
+      "伊拉克",
       "伊朗"
     ],
     "action_hits": [
-      "制裁",
       "油價",
-      "封鎖"
+      "封鎖",
+      "制裁"
+    ]
+  },
+  {
+    "source": "BBC中文",
+    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+    "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 13:57:59 GMT",
+    "summary": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
+    "lang": "zh",
+    "relevance_score": 70,
+    "entity_hits": [
+      "油輪",
+      "海峽",
+      "霍爾木茲"
+    ],
+    "action_hits": [
+      "油輪"
     ]
   },
   {
@@ -27,11 +44,31 @@
     "lang": "zh",
     "relevance_score": 64,
     "entity_hits": [
-      "哈马斯",
-      "以军"
+      "以军",
+      "哈马斯"
     ],
     "action_hits": [
       "空袭"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 17:11:51 GMT",
+    "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "lang": "en",
+    "relevance_score": 100,
+    "entity_hits": [
+      "houthi",
+      "saudi",
+      "yemen"
+    ],
+    "action_hits": [
+      "missile",
+      "bomb",
+      "strike",
+      "ballistic"
     ]
   },
   {
@@ -43,13 +80,13 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "saudi",
       "houthi",
+      "saudi",
       "riyadh"
     ],
     "action_hits": [
-      "strike",
-      "attack"
+      "attack",
+      "strike"
     ]
   },
   {
@@ -61,12 +98,12 @@
     "lang": "en",
     "relevance_score": 67,
     "entity_hits": [
-      "hamas",
-      "israel"
+      "israel",
+      "hamas"
     ],
     "action_hits": [
-      "strike",
-      "killed"
+      "killed",
+      "strike"
     ]
   },
   {
@@ -82,8 +119,25 @@
       "strait"
     ],
     "action_hits": [
-      "tanker",
-      "attack"
+      "attack",
+      "tanker"
+    ]
+  },
+  {
+    "source": "BBC中东",
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 12:47:13 GMT",
+    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+    "lang": "en",
+    "relevance_score": 60,
+    "entity_hits": [
+      "iraq",
+      "iran"
+    ],
+    "action_hits": [
+      "strike",
+      "drone"
     ]
   }
 ]
