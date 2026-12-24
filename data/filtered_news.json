@@ -8,14 +8,14 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "油價",
+      "伊朗",
       "伊拉克",
-      "伊朗"
+      "油價"
     ],
     "action_hits": [
-      "油價",
+      "制裁",
       "封鎖",
-      "制裁"
+      "油價"
     ]
   },
   {
@@ -27,9 +27,9 @@
     "lang": "zh",
     "relevance_score": 70,
     "entity_hits": [
-      "油輪",
       "海峽",
-      "霍爾木茲"
+      "霍爾木茲",
+      "油輪"
     ],
     "action_hits": [
       "油輪"
@@ -60,15 +60,15 @@
     "lang": "en",
     "relevance_score": 100,
     "entity_hits": [
-      "houthi",
       "saudi",
-      "yemen"
+      "yemen",
+      "houthi"
     ],
     "action_hits": [
-      "missile",
-      "bomb",
       "strike",
-      "ballistic"
+      "ballistic",
+      "missile",
+      "bomb"
     ]
   },
   {
@@ -80,13 +80,13 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "houthi",
       "saudi",
-      "riyadh"
+      "riyadh",
+      "houthi"
     ],
     "action_hits": [
-      "attack",
-      "strike"
+      "strike",
+      "attack"
     ]
   },
   {
@@ -98,12 +98,12 @@
     "lang": "en",
     "relevance_score": 67,
     "entity_hits": [
-      "israel",
-      "hamas"
+      "hamas",
+      "israel"
     ],
     "action_hits": [
-      "killed",
-      "strike"
+      "strike",
+      "killed"
     ]
   },
   {
@@ -119,8 +119,8 @@
       "strait"
     ],
     "action_hits": [
-      "attack",
-      "tanker"
+      "tanker",
+      "attack"
     ]
   },
   {
@@ -132,8 +132,8 @@
     "lang": "en",
     "relevance_score": 60,
     "entity_hits": [
-      "iraq",
-      "iran"
+      "iran",
+      "iraq"
     ],
     "action_hits": [
       "strike",
