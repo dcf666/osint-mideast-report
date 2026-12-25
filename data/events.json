@@ -1,17 +1,17 @@
 [
   {
-    "event_id": "a125b0e20564",
-    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "event_id": "435812b3fcac",
+    "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
     "location": "也门",
-    "first_seen_time": "2026-12-22T17:11:51+00:00",
-    "last_updated_time": "2026-12-22T17:11:51+00:00",
+    "first_seen_time": "2026-12-24T15:39:00+00:00",
+    "last_updated_time": "2026-12-24T15:39:00+00:00",
     "current_status": "active_conflict",
     "trend": "stable",
     "confidence": 100,
-    "source_count": 1,
-    "source": "BBC中东",
-    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-    "lang": "en"
+    "source_count": 2,
+    "source": "德国之声",
+    "link": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
+    "lang": "zh"
   },
   {
     "event_id": "5dcfa38f3480",

@@ -1,9 +1,9 @@
 {
   "markets": {
     "brent": {
-      "current": 87.66999816894531,
-      "day_change_pct": -3.29,
-      "war_change_pct": -17.76,
+      "current": 90.80000305175781,
+      "day_change_pct": 0.17,
+      "war_change_pct": -12.96,
       "dates": [
         "11/12",
         "11/13",
@@ -66,14 +66,14 @@
         90.61,
         93.9,
         90.65,
-        87.67
+        90.8
       ],
-      "updated": "2026-12-24T07:14:31.353442"
+      "updated": "2026-12-25T07:32:00.498076"
     },
     "wti": {
-      "current": 80.70999908447266,
-      "day_change_pct": -0.71,
-      "war_change_pct": -14.69,
+      "current": 80.93000030517578,
+      "day_change_pct": -0.44,
+      "war_change_pct": -12.42,
       "dates": [
         "11/12",
         "11/13",
@@ -136,14 +136,14 @@
         81.94,
         84.34,
         81.29,
-        80.71
+        80.93
       ],
-      "updated": "2026-12-24T07:14:31.473762"
+      "updated": "2026-12-25T07:32:00.657449"
     },
     "gold": {
-      "current": 3669.699951171875,
-      "day_change_pct": 1.41,
-      "war_change_pct": -14.62,
+      "current": 3646.699951171875,
+      "day_change_pct": 0.78,
+      "war_change_pct": -15.61,
       "dates": [
         "11/12",
         "11/13",
@@ -206,16 +206,15 @@
         3635.9,
         3607.3,
         3618.6,
-        3669.7
+        3646.7
       ],
-      "updated": "2026-12-24T07:14:31.693232"
+      "updated": "2026-12-25T07:32:00.823893"
     },
     "usd_cny": {
-      "current": 6.680200099945068,
-      "day_change_pct": -0.37,
-      "war_change_pct": -0.46,
+      "current": 6.683199882507324,
+      "day_change_pct": -0.33,
+      "war_change_pct": -0.42,
       "dates": [
-        "11/13",
         "11/16",
         "11/17",
         "11/18",
@@ -244,10 +243,10 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24"
+        "12/24",
+        "12/25"
       ],
       "prices": [
-        6.67,
         6.67,
         6.66,
         6.67,
@@ -276,14 +275,15 @@
         6.71,
         6.71,
         6.71,
+        6.71,
         6.68
       ],
-      "updated": "2026-12-24T07:14:31.821763"
+      "updated": "2026-12-25T07:32:00.983027"
     },
     "nat_gas": {
-      "current": 3.1449999809265137,
-      "day_change_pct": -11.23,
-      "war_change_pct": -4.61,
+      "current": 3.444000005722046,
+      "day_change_pct": -2.79,
+      "war_change_pct": 7.76,
       "dates": [
         "11/12",
         "11/13",
@@ -346,21 +346,24 @@
         3.5,
         3.58,
         3.54,
-        3.14
+        3.44
       ],
-      "updated": "2026-12-24T07:14:31.947813"
+      "updated": "2026-12-25T07:32:01.142402"
     }
   },
   "stocks": {
     "601872": {
       "name": "招商轮船",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 15.36,
+      "change_pct": -0.58,
+      "high": 15.68,
+      "low": 15.24,
+      "volume": 395400
     },
     "600026": {
       "name": "中远海能",
       "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTPSConnectionPool(host='push2delay.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "601975": {
       "name": "招商南油",
@@ -374,16 +377,13 @@
     },
     "601857": {
       "name": "中国石油",
-      "price": 12.51,
-      "change_pct": -2.11,
-      "high": 12.71,
-      "low": 12.46,
-      "volume": 770646
+      "price": null,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "600028": {
       "name": "中国石化",
       "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
     },
     "603619": {
       "name": "中曼石油",
@@ -488,14 +488,14 @@
       "lang": "zh",
       "relevance_score": 88,
       "entity_hits": [
-        "伊朗",
+        "油價",
         "伊拉克",
-        "油價"
+        "伊朗"
       ],
       "action_hits": [
-        "制裁",
+        "油價",
         "封鎖",
-        "油價"
+        "制裁"
       ]
     },
     {
@@ -508,11 +508,28 @@
       "relevance_score": 70,
       "entity_hits": [
         "海峽",
-        "霍爾木茲",
-        "油輪"
+        "油輪",
+        "霍爾木茲"
       ],
       "action_hits": [
         "油輪"
+      ]
+    },
+    {
+      "source": "德国之声",
+      "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
+      "link": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published": "Thu, 24 Dec 2026 15:39:00 GMT",
+      "summary": "中国防长董军提出应推动两军关系提质增效，哈立德亲王则表示沙方愿同中方加强两军战略沟通。但是，双方并没有公开提及也门胡塞武装是否使用中国精密零件“手搓导弹”之问题。这已经成为了中国与沙特双边关系中最为敏感的议题。",
+      "lang": "zh",
+      "relevance_score": 70,
+      "entity_hits": [
+        "沙特",
+        "胡塞",
+        "也门"
+      ],
+      "action_hits": [
+        "导弹"
       ]
     },
     {
@@ -540,14 +557,14 @@
       "lang": "en",
       "relevance_score": 100,
       "entity_hits": [
+        "houthi",
         "saudi",
-        "yemen",
-        "houthi"
+        "yemen"
       ],
       "action_hits": [
+        "missile",
         "strike",
         "ballistic",
-        "missile",
         "bomb"
       ]
     },
@@ -560,13 +577,13 @@
       "lang": "en",
       "relevance_score": 80,
       "entity_hits": [
-        "saudi",
+        "houthi",
         "riyadh",
-        "houthi"
+        "saudi"
       ],
       "action_hits": [
-        "strike",
-        "attack"
+        "attack",
+        "strike"
       ]
     },
     {
@@ -623,18 +640,18 @@
   ],
   "event_states": [
     {
-      "event_id": "a125b0e20564",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "event_id": "435812b3fcac",
+      "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
       "location": "也门",
-      "first_seen_time": "2026-12-22T17:11:51+00:00",
-      "last_updated_time": "2026-12-22T17:11:51+00:00",
+      "first_seen_time": "2026-12-24T15:39:00+00:00",
+      "last_updated_time": "2026-12-24T15:39:00+00:00",
       "current_status": "active_conflict",
       "trend": "stable",
       "confidence": 100,
-      "source_count": 1,
-      "source": "BBC中东",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "lang": "en"
+      "source_count": 2,
+      "source": "德国之声",
+      "link": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
+      "lang": "zh"
     },
     {
       "event_id": "5dcfa38f3480",
@@ -710,7 +727,6 @@
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/25",
         "11/26",
         "11/27",
         "11/28",
@@ -739,7 +755,8 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24"
+        "12/24",
+        "12/25"
       ],
       "transits": [
         0,
@@ -831,34 +848,27 @@
         21,
         69
       ],
-      "date_label": "12月24日"
+      "date_label": "12月25日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-24",
+      "hormuz_last_date": "2026-12-25",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 73,
+      "vlcc_stale_days": 74,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-24"
+      "routes_date": "2026-12-25"
     }
   },
   "meta": {
-    "report_date": "2026.12.24",
-    "report_date_cn": "2026年12月24日",
-    "war_day": 300,
+    "report_date": "2026.12.25",
+    "report_date_cn": "2026年12月25日",
+    "war_day": 301,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-24T15:15:08.270326+08:00",
-    "generated_at_cn": "2026-12-24 15:15:08 北京时间"
+    "generated_at": "2026-12-25T15:32:51.552888+08:00",
+    "generated_at_cn": "2026-12-25 15:32:51 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-25",
-      "brent": 105.05000305175781,
-      "wti": 92.66999816894531,
-      "gold": 4305.60009765625,
-      "usd_cny": 6.703700065612793
-    },
     {
       "date": "2026-09-26",
       "brent": 104.31999969482422,
@@ -1481,6 +1491,13 @@
       "wti": 80.70999908447266,
       "gold": 3669.699951171875,
       "usd_cny": 6.680200099945068
+    },
+    {
+      "date": "2026-12-25",
+      "brent": 90.80000305175781,
+      "wti": 80.93000030517578,
+      "gold": 3646.699951171875,
+      "usd_cny": 6.683199882507324
     }
   ]
 }

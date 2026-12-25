@@ -8,14 +8,14 @@
     "lang": "zh",
     "relevance_score": 88,
     "entity_hits": [
-      "伊朗",
+      "油價",
       "伊拉克",
-      "油價"
+      "伊朗"
     ],
     "action_hits": [
-      "制裁",
+      "油價",
       "封鎖",
-      "油價"
+      "制裁"
     ]
   },
   {
@@ -28,11 +28,28 @@
     "relevance_score": 70,
     "entity_hits": [
       "海峽",
-      "霍爾木茲",
-      "油輪"
+      "油輪",
+      "霍爾木茲"
     ],
     "action_hits": [
       "油輪"
+    ]
+  },
+  {
+    "source": "德国之声",
+    "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
+    "link": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
+    "published": "Thu, 24 Dec 2026 15:39:00 GMT",
+    "summary": "中国防长董军提出应推动两军关系提质增效，哈立德亲王则表示沙方愿同中方加强两军战略沟通。但是，双方并没有公开提及也门胡塞武装是否使用中国精密零件“手搓导弹”之问题。这已经成为了中国与沙特双边关系中最为敏感的议题。",
+    "lang": "zh",
+    "relevance_score": 70,
+    "entity_hits": [
+      "沙特",
+      "胡塞",
+      "也门"
+    ],
+    "action_hits": [
+      "导弹"
     ]
   },
   {
@@ -60,14 +77,14 @@
     "lang": "en",
     "relevance_score": 100,
     "entity_hits": [
+      "houthi",
       "saudi",
-      "yemen",
-      "houthi"
+      "yemen"
     ],
     "action_hits": [
+      "missile",
       "strike",
       "ballistic",
-      "missile",
       "bomb"
     ]
   },
@@ -80,13 +97,13 @@
     "lang": "en",
     "relevance_score": 80,
     "entity_hits": [
-      "saudi",
+      "houthi",
       "riyadh",
-      "houthi"
+      "saudi"
     ],
     "action_hits": [
-      "strike",
-      "attack"
+      "attack",
+      "strike"
     ]
   },
   {
