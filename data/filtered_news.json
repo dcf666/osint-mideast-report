@@ -1,41 +1,5 @@
 [
   {
-    "source": "BBC中文",
-    "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
-    "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 27 Nov 2026 03:35:06 GMT",
-    "summary": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
-    "lang": "zh",
-    "relevance_score": 88,
-    "entity_hits": [
-      "油價",
-      "伊拉克",
-      "伊朗"
-    ],
-    "action_hits": [
-      "油價",
-      "封鎖",
-      "制裁"
-    ]
-  },
-  {
-    "source": "BBC中文",
-    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
-    "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 13:57:59 GMT",
-    "summary": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
-    "lang": "zh",
-    "relevance_score": 70,
-    "entity_hits": [
-      "海峽",
-      "油輪",
-      "霍爾木茲"
-    ],
-    "action_hits": [
-      "油輪"
-    ]
-  },
-  {
     "source": "德国之声",
     "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
     "link": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
@@ -44,9 +8,9 @@
     "lang": "zh",
     "relevance_score": 70,
     "entity_hits": [
-      "沙特",
       "胡塞",
-      "也门"
+      "也门",
+      "沙特"
     ],
     "action_hits": [
       "导弹"
@@ -77,15 +41,15 @@
     "lang": "en",
     "relevance_score": 100,
     "entity_hits": [
-      "houthi",
       "saudi",
-      "yemen"
+      "yemen",
+      "houthi"
     ],
     "action_hits": [
-      "missile",
+      "bomb",
       "strike",
       "ballistic",
-      "bomb"
+      "missile"
     ]
   },
   {
@@ -98,8 +62,8 @@
     "relevance_score": 80,
     "entity_hits": [
       "houthi",
-      "riyadh",
-      "saudi"
+      "saudi",
+      "riyadh"
     ],
     "action_hits": [
       "attack",
@@ -115,8 +79,8 @@
     "lang": "en",
     "relevance_score": 67,
     "entity_hits": [
-      "hamas",
-      "israel"
+      "israel",
+      "hamas"
     ],
     "action_hits": [
       "strike",
@@ -136,8 +100,8 @@
       "strait"
     ],
     "action_hits": [
-      "tanker",
-      "attack"
+      "attack",
+      "tanker"
     ]
   },
   {
@@ -149,12 +113,12 @@
     "lang": "en",
     "relevance_score": 60,
     "entity_hits": [
-      "iran",
-      "iraq"
+      "iraq",
+      "iran"
     ],
     "action_hits": [
-      "strike",
-      "drone"
+      "drone",
+      "strike"
     ]
   }
 ]

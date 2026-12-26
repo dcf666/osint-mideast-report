@@ -68,7 +68,7 @@
         90.65,
         90.8
       ],
-      "updated": "2026-12-25T07:32:00.498076"
+      "updated": "2026-12-26T07:06:11.365344"
     },
     "wti": {
       "current": 80.93000030517578,
@@ -138,7 +138,7 @@
         81.29,
         80.93
       ],
-      "updated": "2026-12-25T07:32:00.657449"
+      "updated": "2026-12-26T07:06:11.698838"
     },
     "gold": {
       "current": 3646.699951171875,
@@ -208,12 +208,12 @@
         3618.6,
         3646.7
       ],
-      "updated": "2026-12-25T07:32:00.823893"
+      "updated": "2026-12-26T07:06:11.908109"
     },
     "usd_cny": {
-      "current": 6.683199882507324,
-      "day_change_pct": -0.33,
-      "war_change_pct": -0.42,
+      "current": 6.680300235748291,
+      "day_change_pct": -0.37,
+      "war_change_pct": -0.48,
       "dates": [
         "11/16",
         "11/17",
@@ -244,7 +244,7 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/25"
+        "12/26"
       ],
       "prices": [
         6.67,
@@ -278,7 +278,7 @@
         6.71,
         6.68
       ],
-      "updated": "2026-12-25T07:32:00.983027"
+      "updated": "2026-12-26T07:06:12.155771"
     },
     "nat_gas": {
       "current": 3.444000005722046,
@@ -348,7 +348,7 @@
         3.54,
         3.44
       ],
-      "updated": "2026-12-25T07:32:01.142402"
+      "updated": "2026-12-26T07:06:12.363522"
     }
   },
   "stocks": {
@@ -362,159 +362,175 @@
     },
     "600026": {
       "name": "中远海能",
-      "price": null,
-      "error": "HTTPSConnectionPool(host='push2delay.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+      "price": 16.9,
+      "change_pct": -0.41,
+      "high": 17.22,
+      "low": 16.74,
+      "volume": 221990
     },
     "601975": {
       "name": "招商南油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 3.47,
+      "change_pct": 0.87,
+      "high": 3.48,
+      "low": 3.42,
+      "volume": 831164
     },
     "600938": {
       "name": "中国海油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 30.83,
+      "change_pct": 1.31,
+      "high": 30.88,
+      "low": 30.37,
+      "volume": 276113
     },
     "601857": {
       "name": "中国石油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 12.66,
+      "change_pct": 1.2,
+      "high": 12.76,
+      "low": 12.54,
+      "volume": 632916
     },
     "600028": {
       "name": "中国石化",
-      "price": null,
-      "error": "HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+      "price": 5.82,
+      "change_pct": 1.22,
+      "high": 5.85,
+      "low": 5.76,
+      "volume": 1254630
     },
     "603619": {
       "name": "中曼石油",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 16.26,
+      "change_pct": -0.73,
+      "high": 16.5,
+      "low": 16.18,
+      "volume": 71644
     },
     "600759": {
       "name": "洲际油气",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 1.63,
+      "change_pct": -2.98,
+      "high": 1.69,
+      "low": 1.63,
+      "volume": 527425
     },
     "601808": {
       "name": "中海油服",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 12.67,
+      "change_pct": -0.63,
+      "high": 12.83,
+      "low": 12.62,
+      "volume": 67340
     },
     "002353": {
       "name": "杰瑞股份",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 70.86,
+      "change_pct": -1.54,
+      "high": 73.54,
+      "low": 70.86,
+      "volume": 89687
     },
     "600803": {
       "name": "新奥股份",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 22.53,
+      "change_pct": 2.04,
+      "high": 22.58,
+      "low": 22.08,
+      "volume": 56578
     },
     "600256": {
       "name": "广汇能源",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 8.09,
+      "change_pct": -0.61,
+      "high": 8.32,
+      "low": 7.99,
+      "volume": 1164278
     },
     "601919": {
       "name": "中远海控",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 18.33,
+      "change_pct": -0.27,
+      "high": 18.46,
+      "low": 18.26,
+      "volume": 485479
     },
     "600760": {
       "name": "中航沈飞",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 42.6,
+      "change_pct": 0.4,
+      "high": 43.35,
+      "low": 42.44,
+      "volume": 104873
     },
     "600893": {
       "name": "航发动力",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 33.1,
+      "change_pct": 0.7,
+      "high": 34.13,
+      "low": 32.76,
+      "volume": 214246
     },
     "600150": {
       "name": "中国船舶",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 36.01,
+      "change_pct": -0.74,
+      "high": 36.76,
+      "low": 36.01,
+      "volume": 435331
     },
     "600547": {
       "name": "山东黄金",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 24.18,
+      "change_pct": -1.19,
+      "high": 24.45,
+      "low": 24.02,
+      "volume": 273834
     },
     "600988": {
       "name": "赤峰黄金",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 32.65,
+      "change_pct": -2.8,
+      "high": 33.42,
+      "low": 32.4,
+      "volume": 345420
     },
     "600489": {
       "name": "中金黄金",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 19.2,
+      "change_pct": -1.69,
+      "high": 19.58,
+      "low": 19.1,
+      "volume": 303598
     },
     "601088": {
       "name": "中国神华",
-      "price": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "price": 51.63,
+      "change_pct": 0.51,
+      "high": 51.9,
+      "low": 51.38,
+      "volume": 163159
     }
   },
   "sectors": {
     "航运": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": 0.48
     },
     "石油": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": null
     },
     "天然气": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": -1.72
     },
     "军工": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": -1.2
     },
     "黄金": {
-      "change_pct": null,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "change_pct": 0.24
     }
   },
   "news": [
-    {
-      "source": "BBC中文",
-      "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
-      "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 03:35:06 GMT",
-      "summary": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
-      "lang": "zh",
-      "relevance_score": 88,
-      "entity_hits": [
-        "油價",
-        "伊拉克",
-        "伊朗"
-      ],
-      "action_hits": [
-        "油價",
-        "封鎖",
-        "制裁"
-      ]
-    },
-    {
-      "source": "BBC中文",
-      "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
-      "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 13:57:59 GMT",
-      "summary": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
-      "lang": "zh",
-      "relevance_score": 70,
-      "entity_hits": [
-        "海峽",
-        "油輪",
-        "霍爾木茲"
-      ],
-      "action_hits": [
-        "油輪"
-      ]
-    },
     {
       "source": "德国之声",
       "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
@@ -524,9 +540,9 @@
       "lang": "zh",
       "relevance_score": 70,
       "entity_hits": [
-        "沙特",
         "胡塞",
-        "也门"
+        "也门",
+        "沙特"
       ],
       "action_hits": [
         "导弹"
@@ -557,15 +573,15 @@
       "lang": "en",
       "relevance_score": 100,
       "entity_hits": [
-        "houthi",
         "saudi",
-        "yemen"
+        "yemen",
+        "houthi"
       ],
       "action_hits": [
-        "missile",
+        "bomb",
         "strike",
         "ballistic",
-        "bomb"
+        "missile"
       ]
     },
     {
@@ -578,8 +594,8 @@
       "relevance_score": 80,
       "entity_hits": [
         "houthi",
-        "riyadh",
-        "saudi"
+        "saudi",
+        "riyadh"
       ],
       "action_hits": [
         "attack",
@@ -595,8 +611,8 @@
       "lang": "en",
       "relevance_score": 67,
       "entity_hits": [
-        "hamas",
-        "israel"
+        "israel",
+        "hamas"
       ],
       "action_hits": [
         "strike",
@@ -616,8 +632,8 @@
         "strait"
       ],
       "action_hits": [
-        "tanker",
-        "attack"
+        "attack",
+        "tanker"
       ]
     },
     {
@@ -629,12 +645,12 @@
       "lang": "en",
       "relevance_score": 60,
       "entity_hits": [
-        "iran",
-        "iraq"
+        "iraq",
+        "iran"
       ],
       "action_hits": [
-        "strike",
-        "drone"
+        "drone",
+        "strike"
       ]
     }
   ],
@@ -654,20 +670,6 @@
       "lang": "zh"
     },
     {
-      "event_id": "5dcfa38f3480",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "location": "伊朗",
-      "first_seen_time": "2026-11-27T03:35:06+00:00",
-      "last_updated_time": "2026-12-22T12:47:13+00:00",
-      "current_status": "active_conflict",
-      "trend": "stable",
-      "confidence": 88,
-      "source_count": 2,
-      "source": "BBC中文",
-      "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
-      "lang": "zh"
-    },
-    {
       "event_id": "292828566d94",
       "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
       "location": "沙特阿拉伯",
@@ -680,20 +682,6 @@
       "source": "BBC中东",
       "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "lang": "en"
-    },
-    {
-      "event_id": "fbb58c9833d4",
-      "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
-      "location": "霍尔木兹海峡",
-      "first_seen_time": "2026-12-22T13:57:59+00:00",
-      "last_updated_time": "2026-12-22T13:57:59+00:00",
-      "current_status": "active_conflict",
-      "trend": "stable",
-      "confidence": 70,
-      "source_count": 2,
-      "source": "BBC中文",
-      "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
-      "lang": "zh"
     },
     {
       "event_id": "672941cd15a6",
@@ -710,6 +698,20 @@
       "lang": "en"
     },
     {
+      "event_id": "572deedf4a8a",
+      "title": "Hormuz ship attacks reach new weekly record",
+      "location": "霍尔木兹海峡",
+      "first_seen_time": "2026-12-21T14:02:10+00:00",
+      "last_updated_time": "2026-12-21T14:02:10+00:00",
+      "current_status": "active_conflict",
+      "trend": "worsening",
+      "confidence": 66,
+      "source_count": 1,
+      "source": "BBC中东",
+      "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+      "lang": "en"
+    },
+    {
       "event_id": "16415adb186c",
       "title": "以军再度空袭加沙医院",
       "location": "中东地区",
@@ -722,12 +724,25 @@
       "source": "FT中文网",
       "link": "https://www.ftchinese.com/story/001111356",
       "lang": "zh"
+    },
+    {
+      "event_id": "be74ad7eba9a",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "location": "伊朗",
+      "first_seen_time": "2026-12-22T12:47:13+00:00",
+      "last_updated_time": "2026-12-22T12:47:13+00:00",
+      "current_status": "active_conflict",
+      "trend": "stable",
+      "confidence": 60,
+      "source_count": 1,
+      "source": "BBC中东",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "lang": "en"
     }
   ],
   "shipping": {
     "hormuz": {
       "dates": [
-        "11/26",
         "11/27",
         "11/28",
         "11/29",
@@ -756,7 +771,8 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/25"
+        "12/25",
+        "12/26"
       ],
       "transits": [
         0,
@@ -848,34 +864,27 @@
         21,
         69
       ],
-      "date_label": "12月25日"
+      "date_label": "12月26日"
     },
     "freshness": {
-      "hormuz_last_date": "2026-12-25",
+      "hormuz_last_date": "2026-12-26",
       "hormuz_stale_days": 0,
       "hormuz_is_estimate": true,
       "vlcc_last_date": "2026-10-12",
-      "vlcc_stale_days": 74,
+      "vlcc_stale_days": 75,
       "vlcc_is_scraped": false,
-      "routes_date": "2026-12-25"
+      "routes_date": "2026-12-26"
     }
   },
   "meta": {
-    "report_date": "2026.12.25",
-    "report_date_cn": "2026年12月25日",
-    "war_day": 301,
+    "report_date": "2026.12.26",
+    "report_date_cn": "2026年12月26日",
+    "war_day": 302,
     "war_start": "2026-02-28",
-    "generated_at": "2026-12-25T15:32:51.552888+08:00",
-    "generated_at_cn": "2026-12-25 15:32:51 北京时间"
+    "generated_at": "2026-12-26T15:07:10.812957+08:00",
+    "generated_at_cn": "2026-12-26 15:07:10 北京时间"
   },
   "history": [
-    {
-      "date": "2026-09-26",
-      "brent": 104.31999969482422,
-      "wti": 92.41000366210938,
-      "gold": 4321.2001953125,
-      "usd_cny": 6.712500095367432
-    },
     {
       "date": "2026-09-27",
       "brent": 97.44000244140625,
@@ -1498,6 +1507,13 @@
       "wti": 80.93000030517578,
       "gold": 3646.699951171875,
       "usd_cny": 6.683199882507324
+    },
+    {
+      "date": "2026-12-26",
+      "brent": 90.80000305175781,
+      "wti": 80.93000030517578,
+      "gold": 3646.699951171875,
+      "usd_cny": 6.680300235748291
     }
   ]
 }

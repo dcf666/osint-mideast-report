@@ -14,20 +14,6 @@
     "lang": "zh"
   },
   {
-    "event_id": "5dcfa38f3480",
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "location": "伊朗",
-    "first_seen_time": "2026-11-27T03:35:06+00:00",
-    "last_updated_time": "2026-12-22T12:47:13+00:00",
-    "current_status": "active_conflict",
-    "trend": "stable",
-    "confidence": 88,
-    "source_count": 2,
-    "source": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
-    "lang": "zh"
-  },
-  {
     "event_id": "292828566d94",
     "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
     "location": "沙特阿拉伯",
@@ -40,20 +26,6 @@
     "source": "BBC中东",
     "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
     "lang": "en"
-  },
-  {
-    "event_id": "fbb58c9833d4",
-    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
-    "location": "霍尔木兹海峡",
-    "first_seen_time": "2026-12-22T13:57:59+00:00",
-    "last_updated_time": "2026-12-22T13:57:59+00:00",
-    "current_status": "active_conflict",
-    "trend": "stable",
-    "confidence": 70,
-    "source_count": 2,
-    "source": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
-    "lang": "zh"
   },
   {
     "event_id": "672941cd15a6",
@@ -70,6 +42,20 @@
     "lang": "en"
   },
   {
+    "event_id": "572deedf4a8a",
+    "title": "Hormuz ship attacks reach new weekly record",
+    "location": "霍尔木兹海峡",
+    "first_seen_time": "2026-12-21T14:02:10+00:00",
+    "last_updated_time": "2026-12-21T14:02:10+00:00",
+    "current_status": "active_conflict",
+    "trend": "worsening",
+    "confidence": 66,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
+  },
+  {
     "event_id": "16415adb186c",
     "title": "以军再度空袭加沙医院",
     "location": "中东地区",
@@ -82,5 +68,19 @@
     "source": "FT中文网",
     "link": "https://www.ftchinese.com/story/001111356",
     "lang": "zh"
+  },
+  {
+    "event_id": "be74ad7eba9a",
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "location": "伊朗",
+    "first_seen_time": "2026-12-22T12:47:13+00:00",
+    "last_updated_time": "2026-12-22T12:47:13+00:00",
+    "current_status": "active_conflict",
+    "trend": "stable",
+    "confidence": 60,
+    "source_count": 1,
+    "source": "BBC中东",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "lang": "en"
   }
 ]
